@@ -9702,6 +9702,28 @@ Splitting the cost of the Eid al-Adha sacrifice among family becomes much easier
 
 قارن هذا بالتقسيم المتساوي (150 ريال لكل واحد)، الذي كان سيجعل خالد يدفع أكثر من ضعف استهلاكه الفعلي رغم غيابه المتكرر.
 
+## هل يمكن تقسيم فاتورة الكهرباء بين الساكنين على عداد واحد؟
+
+نعم، يمكن تقسيم فاتورة كهرباء واحدة بين ساكنين أو أكثر على عداد مشترك بثلاث طرق مختصرة: **التقسيم بالتساوي**، **التقسيم حسب عدد وحدات التكييف أو الغرف المستخدمة**، أو **التقسيم حسب فترات الاستخدام** (نهاري مقابل ليلي). اختيار الطريقة يعتمد على مدى تشابه استخدام كل ساكن للكهرباء.
+
+### الطريقة 1: التقسيم بالتساوي
+مناسبة فقط إذا كان الساكنان يستخدمان المنزل والأجهزة بساعات متقاربة تقريباً.
+
+### الطريقة 2: حسب عدد وحدات التكييف أو الغرف المستخدمة
+كل ساكن يُحسب له نصيب حسب عدد مكيفات غرفته وساعات تشغيلها، بدل الاعتماد على عدد الأشخاص فقط.
+
+### الطريقة 3: حسب فترات الاستخدام (نهاري أم ليلي)
+إذا كان أحدهما يعمل من المنزل نهاراً والآخر يعمل خارجاً ويستخدم المنزل ليلاً فقط، يمكن تقسيم الفاتورة حسب نسبة ساعات كل فترة.
+
+### مثال بالنسب
+ساكنان يتشاركان فاتورة كهرباء واحدة. الساكن أ يعمل من المنزل، فمكيف غرفته يعمل تقريباً 14 ساعة يومياً. الساكن ب يخرج للعمل، فمكيف غرفته يعمل تقريباً 6 ساعات يومياً فقط (ليلاً).
+
+**إجمالي ساعات تشغيل المكيفات** = 14 + 6 = 20 ساعة.
+- نصيب الساكن أ = (14 ÷ 20) × 100 = **70%** من الفاتورة
+- نصيب الساكن ب = (6 ÷ 20) × 100 = **30%** من الفاتورة
+
+بهذه الطريقة يدفع الساكن أ 70% والساكن ب 30%، بدل 50% لكل واحد في التقسيم المتساوي الذي كان سيجعل الساكن ب يدفع أكثر من ضعف نصيبه الفعلي.
+
 ## ماذا عن فاتورة الماء؟
 
 الماء أصعب في القياس الفردي من الكهرباء، لذا الطرق الشائعة:
@@ -9771,6 +9793,9 @@ Splitting the cost of the Eid al-Adha sacrifice among family becomes much easier
 ### هل تُقسّم فاتورة الإنترنت بنفس طريقة الكهرباء؟
 لا، الإنترنت عادة يُقسّم بالتساوي بين الجميع لأن الاستخدام الفردي لا يزيد التكلفة الإجمالية بشكل ملموس، بعكس الكهرباء والماء اللذين يرتبطان مباشرة بالاستهلاك الفعلي.
 
+### كيف اقسم فاتورة الكهرباء بين شخصين؟
+احسبوا نسبة استخدام كل شخص (حسب ساعات تشغيل المكيف، أو فترات الوجود نهاراً وليلاً)، واقسموا الفاتورة بنفس هذه النسبة بدل 50% لكل واحد، إلا إذا كان الاستخدام متقارباً بالفعل فالتقسيم المتساوي يكفي.
+
 ## الخلاصة
 
 فواتير المرافق المشتركة لا يجب أن تكون مصدر خلاف شهري متكرر. اتفقوا على طريقة قياس معقولة للاستهلاك، وثّقوها، ودعوا التطبيق يتابع الحسابات بدل الجدال كل شهر.
@@ -9824,6 +9849,28 @@ A monthly electricity bill of 450 SAR split among 3 roommates:
 - Khaled's share = 90 × 0.79 ≈ 71 SAR
 
 Compare this to an equal split (150 SAR each), which would have made Khaled pay more than double his actual usage despite his frequent absences.
+
+## Can You Split One Electricity Bill Between Housemates on a Single Meter?
+
+Yes, a single electricity bill shared by two or more housemates on one meter can be split with three short methods: **an equal split**, **by the number of AC units or rooms actually used**, or **by usage periods** (daytime vs. nighttime). Which one fits depends on how similar each housemate's electricity use actually is.
+
+### Method 1: An Equal Split
+Only fair if both housemates use the home and its appliances for roughly similar hours.
+
+### Method 2: By the Number of AC Units or Rooms Used
+Each housemate's share is calculated by how many AC units their room has and how many hours they run, instead of relying on headcount alone.
+
+### Method 3: By Usage Periods (Daytime vs. Nighttime)
+If one works from home during the day and the other is out and only uses the home at night, the bill can be split by the ratio of hours in each period.
+
+### A Percentage Example
+Two housemates share one electricity bill. Housemate A works from home, so their room's AC runs about 14 hours a day. Housemate B goes out to work, so their room's AC only runs about 6 hours a day (at night).
+
+**Total AC-running hours** = 14 + 6 = 20 hours.
+- Housemate A's share = (14 ÷ 20) × 100 = **70%** of the bill
+- Housemate B's share = (6 ÷ 20) × 100 = **30%** of the bill
+
+This way, Housemate A pays 70% and Housemate B pays 30%, instead of 50% each under an equal split — which would have made Housemate B pay more than double their actual share.
 
 ## What About the Water Bill?
 
@@ -9893,6 +9940,9 @@ Use a reasonable estimate of the daily hours you spend at home with major applia
 
 ### Is the internet bill split the same way as electricity?
 No, internet is usually split equally among everyone because individual usage doesn't meaningfully increase the total cost, unlike electricity and water, which are directly tied to actual consumption.
+
+### How do I split the electricity bill between two people?
+Calculate each person's usage ratio (based on AC-running hours, or daytime vs. nighttime presence), then split the bill by that same ratio instead of 50/50 — unless usage is already similar, in which case an equal split is fine.
 
 ## Conclusion
 

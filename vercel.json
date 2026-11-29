@@ -34,6 +34,10 @@
       "destination": "/api/smart-link"
     },
     {
+      "source": "/t/:code",
+      "destination": "/t.html"
+    },
+    {
       "source": "/((?!from/|launch/|api/).*)",
       "destination": "/index.html"
     }

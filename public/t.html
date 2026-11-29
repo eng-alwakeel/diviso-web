@@ -1,0 +1,112 @@
+<!doctype html>
+<!--
+  diviso.app/t/<code> — game-table invite (MSG-162 §4). Drop-in for the web
+  repo: serve this file for every /t/* path (see web/README.md). No build
+  step, no dependency, no tracking script.
+
+  What it does for someone WITHOUT the app:
+    1. «نزّل التطبيق» copies the invite link (a tap = the user's own
+       action; nothing is copied on page load) and opens the store with the
+       campaign tags:  utm_source=game_invite & utm_campaign=<game_type>.
+    2. After install + sign-in the app brings them back to this table:
+         Android — the Play install referrer carries game_table=<code>;
+         iOS / fallback — the app's first-open prompt «عندك دعوة؟» pastes
+         the copied link (the system paste button: no clipboard read
+         without the user).
+    3. The table then asks «مين أنت؟».
+  With the app installed the link normally never reaches this page (it is a
+  Universal Link / App Link); «افتح في التطبيق» is there for in-app browsers.
+-->
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>دعوة لطاولة ألعاب · Diviso</title>
+<meta property="og:title" content="تابع نتيجتك مباشرة على جوالك · Diviso">
+<meta property="og:description" content="الشلة تلعب الحين. ادخل الطاولة وشوف نتيجتك جولة بجولة.">
+<style>
+  :root { color-scheme: dark; --bg:#141A18; --card:#1C2421; --line:#2C3733; --ink:#F2F5EE; --mute:#9AA69F; --lime:#C8F169; --on:#141A18; }
+  @media (prefers-color-scheme: light) {
+    :root { color-scheme: light; --bg:#F3F6EC; --card:#FFFFFF; --line:#DDE4D0; --ink:#141A18; --mute:#5E6A62; --lime:#C8F169; --on:#141A18; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; min-height:100dvh; display:grid; place-items:center; padding:16px;
+         background:var(--bg); color:var(--ink);
+         font-family: "Readex Pro", system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif; }
+  main { width:100%; max-width:420px; background:var(--card); border:1px solid var(--line);
+         border-radius:20px; padding:24px 20px; text-align:center; }
+  h1 { font-size:22px; margin:0 0 8px; text-wrap:balance; }
+  p { color:var(--mute); font-size:15px; line-height:1.7; margin:0 0 16px; }
+  .code { direction:ltr; font-variant-numeric:tabular-nums; background:var(--bg); border:1px solid var(--line);
+          border-radius:10px; padding:10px 12px; font-size:14px; margin:0 0 16px; overflow-wrap:anywhere; }
+  a.btn, button.btn { display:block; width:100%; border:0; border-radius:14px; padding:14px 16px; font:inherit;
+          font-weight:700; font-size:16px; cursor:pointer; text-decoration:none; margin:0 0 10px; }
+  .primary { background:var(--lime); color:var(--on); }
+  .ghost { background:transparent; color:var(--ink); border:1px solid var(--line) !important; }
+  .btn:focus-visible { outline:3px solid var(--lime); outline-offset:2px; }
+  ol { text-align:start; color:var(--mute); font-size:14px; line-height:1.9; padding-inline-start:20px; margin:8px 0 0; }
+  .bad { color:var(--ink); }
+  [hidden] { display:none !important; }
+</style>
+</head>
+<body>
+<main>
+  <section id="ok" hidden>
+    <h1>الشلة تلعب الحين</h1>
+    <p>ادخل الطاولة وتابع نتيجتك مباشرة على جوالك، جولة بجولة.</p>
+    <div class="code" id="link"></div>
+    <a class="btn primary" id="open">افتح في التطبيق</a>
+    <button class="btn ghost" id="get" type="button">ما عندي التطبيق، نزّله</button>
+    <ol>
+      <li>نزّل Diviso وسجّل دخولك.</li>
+      <li>أول ما يفتح، يسألك «عندك دعوة؟». اضغط <b>لصق</b>.</li>
+      <li>تدخل الطاولة، وتختار اسمك من الورقة.</li>
+    </ol>
+    <p id="copied" role="status" hidden style="margin-top:14px">تم نسخ رابط الدعوة ✓</p>
+  </section>
+  <section id="bad" hidden>
+    <h1 class="bad">الرابط مو كامل</h1>
+    <p>اطلب من صاحب الطاولة يرسل لك رابط الدعوة من جديد.</p>
+    <a class="btn primary" href="/">Diviso</a>
+  </section>
+</main>
+<script>
+(function () {
+  var IOS = 'https://apps.apple.com/app/id6761329043';
+  var PLAY = 'https://play.google.com/store/apps/details?id=app.diviso';
+  var m = location.pathname.match(/^\/t\/([A-Za-z0-9]{6,32})\/?$/);
+  if (!m) { document.getElementById('bad').hidden = false; return; }
+  var code = m[1];
+  var q = new URLSearchParams(location.search);
+  // Only known game types become a campaign name; anything else is "game".
+  var type = /^(tickler|baloot|hand|kout|tarneeb)$/.test(q.get('utm_campaign') || '') ? q.get('utm_campaign') : 'game';
+  var via = q.get('via') === 'qr' ? 'qr' : 'link';
+  var link = 'https://diviso.app/t/' + code;
+
+  document.getElementById('link').textContent = link;
+  document.getElementById('open').href = 'diviso://t/' + code + (via === 'qr' ? '?via=qr' : '');
+  document.getElementById('ok').hidden = false;
+
+  document.getElementById('get').addEventListener('click', function () {
+    var go = function () {
+      var ua = navigator.userAgent || '';
+      if (/Android/i.test(ua)) {
+        var ref = 'utm_source=game_invite&utm_medium=' + via + '&utm_campaign=' + type + '&game_table=' + code;
+        location.href = PLAY + '&referrer=' + encodeURIComponent(ref);
+      } else {
+        // App Store campaign link: pt = provider token, ct = campaign token.
+        // Same pt as src/lib/appStoreLinks.ts (APP_STORE_PROVIDER_TOKEN).
+        location.href = IOS + '?pt=118372368&ct=game_invite_' + type + '&mt=8';
+      }
+    };
+    var done = function () { document.getElementById('copied').hidden = false; setTimeout(go, 350); };
+    // The tap is the consent: the link is copied only here, never on load.
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(link).then(done, go);
+    } else { go(); }
+  });
+})();
+</script>
+</body>
+</html>

@@ -27,12 +27,19 @@ export const appStoreUrl = (ct: string): string =>
 
 // GA4 key event: app_store_click with the same ct (register `ct` as an
 // event-scoped custom dimension "campaign_tag_ct" in GA4 to report on it).
+//
+// ORD-026: `window.gtag` is a queue from the first paint (index.html), so the
+// event is kept even when the button is tapped before gtag.js has loaded.
+// `transport_type: 'beacon'` sends it with navigator.sendBeacon, which
+// survives the page going to the background when the App Store opens.
 export const trackAppStoreClick = (ct: string): void => {
   try {
     window.gtag?.("event", "app_store_click", {
       ct: campaignToken(ct),
       page_path: window.location.pathname,
+      transport_type: "beacon",
     });
+    window.__loadThirdPartyScripts?.();
   } catch {
     /* analytics must never block navigation */
   }
@@ -65,7 +72,9 @@ export const trackPlayStoreClick = (campaign: string): void => {
     window.gtag?.("event", "play_store_click", {
       campaign: campaignToken(campaign),
       page_path: window.location.pathname,
+      transport_type: "beacon",
     });
+    window.__loadThirdPartyScripts?.();
   } catch {
     /* analytics must never block navigation */
   }

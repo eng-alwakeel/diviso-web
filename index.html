@@ -303,7 +303,17 @@
     <script>
       (function() {
         var loaded = false;
-        
+
+        // ORD-026: the gtag queue exists from the first paint, before
+        // gtag.js is fetched. A store button tapped in the first seconds
+        // used to call an undefined window.gtag, so app_store_click was
+        // dropped. Now the event waits in dataLayer and is sent as soon as
+        // gtag.js loads (the tap itself starts that load, below).
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = window.gtag || function(){ window.dataLayer.push(arguments); };
+        window.gtag('js', new Date());
+        window.gtag('config', 'G-HB3NHRL0GT');
+
         function loadThirdPartyScripts() {
           if (loaded) return;
           loaded = true;
@@ -327,18 +337,12 @@
           'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
           })(window,document,'script','dataLayer','GTM-NXKCG8ZD');
           
-          // GA4 Direct
+          // GA4 Direct (js + config are already queued above; gtag.js
+          // replays the queue when it loads, so no onload config here)
           var gaScript = document.createElement('script');
           gaScript.async = true;
           gaScript.src = 'https://www.googletagmanager.com/gtag/js?id=G-HB3NHRL0GT';
           document.head.appendChild(gaScript);
-          gaScript.onload = function() {
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            window.gtag = gtag;
-            gtag('js', new Date());
-            gtag('config', 'G-HB3NHRL0GT');
-          };
           
           // TikTok Pixels
           !function (w, d, t) {
@@ -373,6 +377,10 @@
           document.body.appendChild(noscript2);
         }
         
+        // ORD-026: a store click can ask for the analytics scripts right away
+        // (src/lib/appStoreLinks.ts), without waiting for the listeners below.
+        window.__loadThirdPartyScripts = loadThirdPartyScripts;
+
         // Load on user interaction or after 5 seconds
         document.addEventListener('scroll', loadThirdPartyScripts, { once: true, passive: true });
         document.addEventListener('click', loadThirdPartyScripts, { once: true });

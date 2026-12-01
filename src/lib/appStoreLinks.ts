@@ -48,10 +48,19 @@ export interface PlayUtm {
   campaign: string;
 }
 
-export const playStoreUrl = ({ source, medium, campaign }: PlayUtm): string => {
-  const referrer =
+// `extra` rides along in the referrer for the app to read after install
+// (Play Install Referrer). Values keep their case, so pass only validated
+// ones, e.g. game_table=<code> for a table invite.
+export const playStoreUrl = (
+  { source, medium, campaign }: PlayUtm,
+  extra?: Record<string, string>,
+): string => {
+  let referrer =
     `utm_source=${campaignToken(source)}&utm_medium=${campaignToken(medium)}` +
     `&utm_campaign=${campaignToken(campaign)}`;
+  for (const [key, value] of Object.entries(extra ?? {})) {
+    referrer += `&${key}=${encodeURIComponent(value)}`;
+  }
   return `${PLAY_STORE_URL}&referrer=${encodeURIComponent(referrer)}`;
 };
 

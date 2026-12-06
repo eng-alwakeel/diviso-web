@@ -12203,6 +12203,28 @@ Successful shared housing needs good organization. With Diviso, you'll never wor
 | **المجموع** | **950 ريال** |
 | **للشخص** | **238 ريال** |
 
+## كيف تقسمون قطّة الكشتة؟
+
+قطّة الكشتة غالباً لا تُدفع من شخص واحد: كل واحد يتحمل بنداً مختلفاً (بقالة، حطب وبنزين، استئجار خيمة)، فتختلف المبالغ المدفوعة فعلياً عن نصيب كل شخص العادل. الطريقة الأعدل هي حساب نصيب كل شخص أولاً، ثم مقارنته بما دفعه فعلياً لتحديد أقل عدد تحويلات يسوّي الحساب.
+
+### مثال عملي: 5 أصدقاء في رحلة كشتة
+
+5 أصدقاء في رحلة كشتة واحدة. ثلاثة منهم تحمّلوا بنوداً مختلفة:
+- **الصديق الأول**: اشترى البقالة، بما يمثل **35%** من إجمالي تكلفة الرحلة
+- **الصديق الثاني**: دفع الحطب والبنزين، بما يمثل **25%** من الإجمالي
+- **الصديق الثالث**: استأجر الخيمة، بما يمثل **40%** من الإجمالي
+- **الصديقان الرابع والخامس**: لم يدفعا شيئاً مباشرة
+
+**نصيب كل شخص العادل** = 100% ÷ 5 = **20% من الإجمالي**، بغض النظر عن من دفع ماذا.
+
+بمقارنة ما دفعه كل شخص بنصيبه العادل:
+- الصديق الأول: دفع 35%، نصيبه 20% → له فائض **15%**
+- الصديق الثاني: دفع 25%، نصيبه 20% → له فائض **5%**
+- الصديق الثالث: دفع 40%، نصيبه 20% → له فائض **20%**
+- الصديقان الرابع والخامس: دفعا 0%، نصيب كل واحد 20% → على كل واحد منهما **20%**
+
+**من يدفع لمن؟** بأقل عدد تحويلات: الصديق الرابع يحوّل 20% كاملة للصديق الثالث (يُسوَّى حسابهما بالكامل). الصديق الخامس يحوّل 15% للصديق الأول (يُسوَّى حساب الأول)، ثم يحوّل 5% المتبقية للصديق الثاني (يُسوَّى حساب الاثنين الباقيين). **3 تحويلات فقط** تكفي لتسوية حساب الخمسة، بدل أن يحوّل كل شخص لكل شخص آخر.
+
 ## كيف تقسم المصاريف؟
 
 ### قبل الرحلة
@@ -12234,6 +12256,11 @@ Successful shared housing needs good organization. With Diviso, you'll never wor
 - حساب تلقائي لنصيب كل شخص
 - تسجيل من دفع ماذا
 - تسوية سهلة بعد الرحلة
+
+## أسئلة شائعة
+
+### كيف تقسمون مصاريف رحلة الكشتة مع الأصدقاء؟
+احسبوا نصيب كل شخص العادل (الإجمالي ÷ عدد المشاركين)، ثم قارنوه بما دفعه كل شخص فعلياً لتحديد أقل عدد تحويلات يسوّي الحساب، بدل أن يحوّل كل شخص لكل شخص آخر.
 
 ## الخلاصة
 
@@ -12284,6 +12311,28 @@ Camping is one of the best activities in Saudi Arabia, especially in winter. Goo
 | **Total** | **950 SAR** |
 | **Per Person** | **238 SAR** |
 
+## How Do You Split a Camping Trip's Costs?
+
+A camping trip's costs usually aren't paid by one person: each person typically covers a different item (groceries, firewood and gas, renting a tent), so what each person actually paid ends up differing from their fair share. The fairer approach is to calculate each person's fair share first, then compare it to what they actually paid to find the minimum number of transfers needed to settle up.
+
+### A Worked Example: 5 Friends on a Camping Trip
+
+5 friends on one camping trip. Three of them each covered a different item:
+- **Friend 1**: bought the groceries, representing **35%** of the trip's total cost
+- **Friend 2**: paid for firewood and gas, representing **25%** of the total
+- **Friend 3**: rented the tent, representing **40%** of the total
+- **Friends 4 and 5**: didn't pay for anything directly
+
+**Each person's fair share** = 100% ÷ 5 = **20% of the total**, regardless of who paid for what.
+
+Comparing what each person actually paid to their fair share:
+- Friend 1: paid 35%, fair share 20% → owed back **15%**
+- Friend 2: paid 25%, fair share 20% → owed back **5%**
+- Friend 3: paid 40%, fair share 20% → owed back **20%**
+- Friends 4 and 5: paid 0%, fair share 20% each → each owes **20%**
+
+**Who pays whom?** With the minimum number of transfers: Friend 4 transfers the full 20% to Friend 3 (fully settling both of their balances). Friend 5 transfers 15% to Friend 1 (settling Friend 1's balance), then transfers the remaining 5% to Friend 2 (settling the last two balances). **Just 3 transfers** are enough to settle all five balances, instead of everyone transferring to everyone else.
+
 ## How to Split Expenses?
 
 ### Before the Trip
@@ -12315,6 +12364,11 @@ Camping is one of the best activities in Saudi Arabia, especially in winter. Goo
 - Automatic calculation of each person's share
 - Record who paid what
 - Easy settlement after the trip
+
+## Frequently Asked Questions
+
+### How do you split camping trip costs with friends?
+Calculate each person's fair share (the total divided by the number of participants), then compare it to what each person actually paid to find the minimum number of transfers that settles the balance, instead of everyone transferring to everyone else.
 
 ## Conclusion
 

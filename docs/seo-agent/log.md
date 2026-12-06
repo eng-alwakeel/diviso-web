@@ -2,6 +2,7 @@
 
 One line per article, newest first.
 
+- 2026-12-06 | refresh | https://diviso.app/blog/camping-budget-guide | source: insights.md open item 1 (2026-11-30 refresh, carried over from 2026-11-23) — added "how do you split a camping trip's costs" H2 in both languages (5-friends percentage worked example, 3 minimum transfers) + new FAQ section with 1 item; pre-existing price ranges/markdown tables elsewhere untouched, out of scope
 - 2026-12-03 | refresh | https://diviso.app/blog/split-school-van-driver-cost-between-families | source: insights.md open item 2 (2026-11-30 refresh) — title/description retitle only (17 impressions at pos 7.2, 0 clicks); slug/keywords/body/CTA unchanged
 - 2026-12-01 | refresh | https://diviso.app/blog/best-splitting-apps-saudi | source: insights.md open item 1 (2026-11-30 refresh) — title/description retitle only, removing «أفضل»/"Best" (lesson Q2); slug/keywords/body/CTA unchanged. Noted for a future task: body still uses markdown tables, which the renderer doesn't support
 - 2026-11-29 | refresh | https://diviso.app/blog/split-electricity-water-bills-by-usage | source: insights.md open item 3 (2026-11-23 refresh) — added "can you split one electricity bill on a single meter" H2 in both languages (equal / AC-units-or-rooms / usage-periods methods + 2-housemate percentage example, 70%/30%) + 1 FAQ item; no prices in the new section

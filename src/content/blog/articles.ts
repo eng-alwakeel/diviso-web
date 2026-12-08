@@ -16,6 +16,180 @@ export interface BlogArticle {
 
 export const blogArticles: BlogArticle[] = [
   {
+    slug: "split-group-flight-booking-one-card",
+    title: "شخص حجز طيران المجموعة ببطاقته: كيف تُسترد الحصص والرسوم؟",
+    titleEn: "One Person Booked the Group's Flights on Their Card: How Do You Recover Shares and Fees?",
+    description: "عند حجز طيران المجموعة ببطاقة شخص واحد، نصيب كل فرد يشمل سعر تذكرته وحصته من رسوم الحجز، لا سعر التذكرة فقط. دليل عملي بمثال بالنسب لتوزيع الرسوم الثابتة وأسعار التذاكر المختلفة.",
+    descriptionEn: "When one person books a group's flights on their own card, each person's share includes their ticket price plus a share of the booking fees — not just the ticket price alone. A practical guide with a percentage worked example for splitting flat fees and differently priced tickets.",
+    keywords: ["تقسيم حجز طيران المجموعة", "من يرد المبلغ لحامل البطاقة", "رسوم حجز الطيران كيف تقسم", "استرداد نصيب تذكرة الطيران من المجموعة", "حجز تذاكر جماعية ببطاقة واحدة", "تقسيط حجز الطيران بين الأصدقاء"],
+    keywordsEn: ["splitting a group flight booking cost", "who pays back the card holder for flights", "how to split airline booking fees", "recovering a flight ticket share from the group", "booking group flights on one card", "splitting flight installments between friends"],
+    category: "guides",
+    readTime: 9,
+    publishDate: "2026-12-08",
+    content: `
+## الإجابة المختصرة
+
+عند حجز طيران المجموعة ببطاقة شخص واحد، نصيب كل فرد يجب أن يشمل **سعر تذكرته + حصته من أي رسوم إضافية** (رسوم حجز، رسوم تحويل عملة، رسوم تقسيط إن وُجدت) — لا سعر التذكرة فقط. الفرق الجوهري هنا أن رسوم الحجز غالباً **رسم ثابت لكامل الحجز**، فتُقسّم بالتساوي بين المشاركين، بينما أسعار التذاكر نفسها قد تختلف من شخص لآخر فتُحسب كل تذكرة على حدة.
+
+## لماذا تختلف حصة كل شخص عن سعر تذكرته فقط؟
+
+- **رسوم خدمة الحجز**: غالباً رسم ثابت يُفرض مرة واحدة على كامل عملية الحجز، لا على كل تذكرة بشكل نسبي
+- **رسوم تحويل العملة**: إذا كانت بطاقة حامل الحجز بعملة مختلفة عن عملة شركة الطيران، تُضاف نسبة تحويل على الإجمالي
+- **رسوم التقسيط**: لو دُفع الحجز بالتقسيط (بطاقة ائتمان أو تطبيق تقسيط)، قد تُضاف رسوم تقسيط منفصلة
+- **اختلاف سعر التذكرة نفسها**: مواعيد حجز مختلفة أو اختيار مقعد مختلف يجعلان تذكرة كل شخص بسعر مختلف قليلاً
+
+## مثال عملي: 4 أشخاص يحجزون رحلة جماعية ببطاقة واحدة
+
+شخص واحد (الشخص د) حجز 4 تذاكر ببطاقته. أسعار التذاكر الفردية تختلف قليلاً:
+
+- **الشخص أ**: تذكرته تمثل 30% من إجمالي سعر التذاكر
+- **الشخص ب**: تذكرته تمثل 25%
+- **الشخص ج**: تذكرته تمثل 25%
+- **الشخص د** (حامل البطاقة): تذكرته تمثل 20%
+
+بالإضافة لذلك، فُرض **رسم خدمة حجز ثابت** لكامل العملية يساوي 8% من إجمالي سعر التذاكر — هذا الرسم لا يتغير بتغير سعر كل تذكرة، فيُقسّم بالتساوي بين الأربعة (2% لكل شخص من إجمالي سعر التذاكر).
+
+**إجمالي التكلفة** = 100% (تذاكر) + 8% (رسم ثابت) = 108%.
+
+**نصيب كل شخص من الإجمالي**:
+- الشخص أ = 30% (تذكرته) + 2% (ربع الرسم) = 32 من 108 ≈ **29.6%**
+- الشخص ب = 25% + 2% = 27 من 108 ≈ **25.0%**
+- الشخص ج = 25% + 2% = 27 من 108 ≈ **25.0%**
+- الشخص د = 20% + 2% = 22 من 108 ≈ **20.4%**
+
+لاحظوا أن حصة الرسم الثابت واحدة لكل شخص (2% من إجمالي سعر التذاكر)، بينما حصة التذكرة نفسها تختلف — هذا ما يجعل "القسمة بالتساوي على الإجمالي كله" غير دقيقة هنا.
+
+## كيف تتعاملون مع التغيير أو الإلغاء بعد الحجز؟
+
+### إذا انسحب شخص بعد الحجز
+غالباً رسوم الإلغاء أو التغيير تُفرض على تذكرة ذلك الشخص فقط، فيتحمّلها هو، لا المجموعة كاملة — إلا إذا كان الاتفاق المسبق مختلفاً.
+
+### إذا تغيّر موعد الرحلة لكل المجموعة
+رسوم التغيير الجماعي (لو فُرضت دفعة واحدة على الحجز كامل) تُقسّم بنفس منطق رسم الحجز الأصلي: بالتساوي بين كل من بقي في الحجز.
+
+## خطوات عملية لتحصيل النصيب من المجموعة
+
+### الخطوة 1: احسبوا نصيب كل شخص فور تأكيد الحجز
+لا تنتظروا حتى موعد الرحلة؛ احسبوا سعر كل تذكرة + حصتها من الرسوم الثابتة مباشرة بعد الحجز.
+
+### الخطوة 2: حدد موعداً واضحاً للتحصيل
+خصوصاً لو كان الحجز بالتقسيط، يجب تحصيل نصيب كل شخص قبل موعد كل دفعة، لا بعده.
+
+### الخطوة 3: سجّلوا من دفع ومتى
+توثيق الدفعات لحظة حدوثها يمنع النزاع لاحقاً حول من سدّد نصيبه بالفعل.
+
+## أخطاء شائعة عند حجز طيران المجموعة ببطاقة واحدة
+
+- **قسمة الرسوم الثابتة بالتناسب مع سعر التذكرة** بدلاً من تقسيمها بالتساوي، رغم أنها رسم موحد لكل الحجز
+- **الانتظار حتى موعد السفر لتحصيل النصيب**، مما يصعّب المتابعة لو تأخر أحدهم
+- **عدم توضيح من يتحمل رسوم الإلغاء أو التغيير مسبقاً**، فيصبح موضع خلاف لاحقاً
+
+## كيف يساعد Diviso في هذا الموقف؟
+
+- ✅ تسجيل الحجز كمصروف واحد، مع تقسيم التذاكر والرسوم الثابتة كل بطريقته المناسبة
+- ✅ عرض نصيب كل شخص بوضوح فور الحجز، لا بعد السفر
+- ✅ واجهة عربية أصلية وريال سعودي
+
+## أسئلة شائعة
+
+### هل تُقسَّم رسوم الحجز بالتساوي أم حسب سعر التذكرة؟
+رسوم الخدمة الثابتة التي تُفرض مرة واحدة على كامل الحجز تُقسّم بالتساوي بين المشاركين، أما سعر كل تذكرة فيُحسب على حدة حسب سعره الفعلي.
+
+### من يدفع رسوم الإلغاء إذا انسحب أحد المشاركين؟
+عادة يتحمّل الشخص المنسحب رسوم إلغاء أو تغيير تذكرته فقط، لا المجموعة كاملة، إلا لو اتُّفق على ترتيب مختلف قبل الحجز.
+
+### متى يجب تحصيل النصيب من المجموعة؟
+الأفضل تحصيل نصيب كل شخص فور تأكيد الحجز، وقبل موعد كل دفعة لو كان الحجز بالتقسيط، لا بعد السفر.
+
+## الخلاصة
+
+حجز طيران المجموعة ببطاقة واحدة يحتاج حساباً أدق من "اقسموا المبلغ على عدد الأشخاص": احسبوا سعر كل تذكرة على حدة، وزّعوا الرسوم الثابتة بالتساوي، وحصّلوا النصيب فور الحجز لا بعد السفر.
+
+**سوّ مجموعتك في Diviso الآن وأضف أول مصروف.**
+    `,
+    contentEn: `
+## The Short Answer
+
+When one person books a group's flights on their own card, each person's share should include **their ticket price plus a share of any extra fees** (booking fees, currency conversion fees, installment fees if applicable) — not just the ticket price alone. The key difference here is that booking fees are often **a flat charge for the whole booking**, split equally among participants, while the ticket prices themselves can differ from person to person and are calculated individually.
+
+## Why Does Each Person's Share Differ From Their Ticket Price Alone?
+
+- **Booking service fees**: usually a flat charge applied once to the entire booking, not proportionally to each ticket
+- **Currency conversion fees**: if the booking card's currency differs from the airline's, a conversion percentage is added to the total
+- **Installment fees**: if the booking was paid in installments (a credit card plan or a BNPL app), separate installment fees may apply
+- **Different ticket prices themselves**: different booking times or seat selections mean each person's ticket can cost a slightly different amount
+
+## A Worked Example: 4 People Booking a Group Trip on One Card
+
+One person (Person D) booked 4 tickets on their card. The individual ticket prices differ slightly:
+
+- **Person A**: their ticket represents 30% of the total ticket price
+- **Person B**: their ticket represents 25%
+- **Person C**: their ticket represents 25%
+- **Person D** (the card holder): their ticket represents 20%
+
+On top of that, a **flat booking service fee** for the whole transaction equal to 8% of the total ticket price was charged — this fee doesn't change based on each ticket's price, so it's split equally among the four (2% each, of the total ticket price).
+
+**Total cost** = 100% (tickets) + 8% (flat fee) = 108%.
+
+**Each person's share of the total**:
+- Person A = 30% (their ticket) + 2% (a quarter of the fee) = 32 of 108 ≈ **29.6%**
+- Person B = 25% + 2% = 27 of 108 ≈ **25.0%**
+- Person C = 25% + 2% = 27 of 108 ≈ **25.0%**
+- Person D = 20% + 2% = 22 of 108 ≈ **20.4%**
+
+Notice that the flat fee's share is the same for everyone (2% of the total ticket price), while each person's ticket share differs — which is exactly why splitting the whole total equally isn't accurate here.
+
+## How Do You Handle a Change or Cancellation After Booking?
+
+### If One Person Drops Out After Booking
+Cancellation or change fees are usually charged on that person's own ticket only, so they bear it alone, not the whole group — unless a different arrangement was agreed beforehand.
+
+### If the Trip Date Changes for the Whole Group
+A group-wide change fee (if charged once on the entire booking) is split using the same logic as the original booking fee: equally among whoever remains on the booking.
+
+## A Practical Path for Collecting Shares From the Group
+
+### Step 1: Calculate Each Person's Share the Moment the Booking Is Confirmed
+Don't wait until the trip date; calculate each ticket's price plus its share of the flat fees right after booking.
+
+### Step 2: Set a Clear Collection Deadline
+Especially if the booking was paid in installments, each person's share should be collected before every due date, not after.
+
+### Step 3: Log Who Paid and When
+Documenting payments as they happen prevents later disputes over who actually settled their share.
+
+## Common Mistakes When Booking Group Flights on One Card
+
+- **Splitting the flat fee proportionally to ticket price** instead of equally, even though it's a single uniform charge for the whole booking
+- **Waiting until the trip date to collect shares**, which makes following up harder if someone falls behind
+- **Not clarifying upfront who bears cancellation or change fees**, which turns into a dispute later
+
+## How Diviso Helps With This
+
+- ✅ Logs the booking as one expense, splitting tickets and flat fees each in the way that fits them
+- ✅ Clearly shows each person's share right after booking, not after the trip
+- ✅ A native Arabic interface and Saudi Riyal
+
+## Frequently Asked Questions
+
+### Is the booking fee split equally or by ticket price?
+A flat service fee charged once for the whole booking is split equally among participants, while each ticket's price is calculated individually based on its actual cost.
+
+### Who pays the cancellation fee if a participant drops out?
+Usually the person who drops out bears their own ticket's cancellation or change fee alone, not the whole group, unless a different arrangement was agreed before booking.
+
+### When should shares be collected from the group?
+Ideally right after the booking is confirmed, and before each due date if the booking is paid in installments — not after the trip.
+
+## Conclusion
+
+Booking group flights on one card needs a more precise calculation than "just divide the total by headcount": calculate each ticket individually, split flat fees equally, and collect shares right after booking, not after the trip.
+
+**Create your group in Diviso now and add your first expense.**
+    `
+  },
+  {
     slug: "split-shared-drinking-water-gallons-roommates",
     title: "قوارير الماء (5 جالون) في السكن المشترك: صندوق شهري أم بالدور؟",
     titleEn: "Shared Drinking Water Jugs in a Shared House: A Monthly Fund or Taking Turns?",

@@ -2,6 +2,7 @@
 
 One line per article, newest first.
 
+- 2026-12-08 | new | https://diviso.app/blog/split-group-flight-booking-one-card | source: insights.md open item 1 (2026-12-07 refresh, "do this first") / backlog.md row 6 — 4-person percentage worked example (differently-priced tickets 30/25/25/20% + 8% flat booking fee split equally not proportionally), cancellation/change-fee handling, activation CTA; no prices/fabricated stats; backlog row 6 moved to Published
 - 2026-12-06 | refresh | https://diviso.app/blog/camping-budget-guide | source: insights.md open item 1 (2026-11-30 refresh, carried over from 2026-11-23) — added "how do you split a camping trip's costs" H2 in both languages (5-friends percentage worked example, 3 minimum transfers) + new FAQ section with 1 item; pre-existing price ranges/markdown tables elsewhere untouched, out of scope
 - 2026-12-03 | refresh | https://diviso.app/blog/split-school-van-driver-cost-between-families | source: insights.md open item 2 (2026-11-30 refresh) — title/description retitle only (17 impressions at pos 7.2, 0 clicks); slug/keywords/body/CTA unchanged
 - 2026-12-01 | refresh | https://diviso.app/blog/best-splitting-apps-saudi | source: insights.md open item 1 (2026-11-30 refresh) — title/description retitle only, removing «أفضل»/"Best" (lesson Q2); slug/keywords/body/CTA unchanged. Noted for a future task: body still uses markdown tables, which the renderer doesn't support

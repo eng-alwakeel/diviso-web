@@ -7,7 +7,6 @@ Ordered. Status: todo / published. Slugs are suggestions (kebab-case, English).
 | 3 | split-birthday-dinner-who-pays-for-birthday-person | عشاء عيد الميلاد: من يدفع حصة صاحب المناسبة؟ | tips | todo |
 | 4 | split-hotel-room-different-nights | تقسيم غرفة فندق عندما يبقى كل شخص عدد ليالي مختلف | guides | todo |
 | 5 | split-internet-wifi-bill-roommates-usage | فاتورة الإنترنت في السكن المشترك: بالتساوي أم بالاستخدام؟ | tips | todo |
-| 6 | split-group-flight-booking-one-card | شخص حجز طيران المجموعة ببطاقته: كيف تُسترد الحصص والرسوم | guides | todo |
 | 7 | split-graduation-party-cost-families | حفلة تخرج مشتركة بين عدة عائلات | guides | todo |
 | 8 | split-house-cleaner-cost-roommates | عاملة التنظيف في الشقة المشتركة: تقسيم حسب الغرف | tips | todo |
 | 11 | split-council-tax-flatmates-uk | (EN-led) How to split council tax with flatmates (incl. student exemption) | guides | todo |
@@ -27,5 +26,6 @@ Ordered. Status: todo / published. Slugs are suggestions (kebab-case, English).
 | bill-split-calculation-worked-examples | كيف تحسب تقسيم الفاتورة يدوياً: 3 معادلات بأمثلة رقمية (بالتساوي، بالبند، مع الضريبة والخدمة) | guides | 2026-11-12 |
 | ask-friend-to-pay-back-money-politely | كيف تطالب صديقك بفلوسك بدون إحراج — 5 عبارات جاهزة وتوقيت مناسب | tips | 2026-11-15 |
 | split-shared-drinking-water-gallons-roommates | قوارير الماء (5 جالون) في السكن المشترك: صندوق شهري أم بالدور؟ | tips | 2026-11-22 |
+| split-group-flight-booking-one-card | شخص حجز طيران المجموعة ببطاقته: كيف تُسترد الحصص والرسوم | guides | 2026-12-08 |
 
 (full history: see docs/seo-agent/log.md)

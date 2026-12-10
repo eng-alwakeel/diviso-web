@@ -373,7 +373,7 @@ Choosing how to buy drinking water jugs in a shared house depends on how similar
     content: `
 ## الإجابة المختصرة
 
-أفضل طريقة لطلب فلوسك من صديقك بدون إحراج تجمع بين **توقيتين محددين** (قريب من وقت المصروف نفسه، أو قبل مناسبة جديدة تحتاج دفعة إضافية) و**عبارة واضحة تذكر المبلغ والسياق بالتحديد**، بدلاً من تذكير عام يترك الباب مفتوحاً للتأجيل. الإحراج يحصل عادة بسبب غياب هذين العنصرين معاً، لا بسبب طلب الفلوس نفسه.
+طلب فلوسك من صديقك بدون إحراج يعتمد على الجمع بين **توقيتين محددين** (قريب من وقت المصروف نفسه، أو قبل مناسبة جديدة تحتاج دفعة إضافية) و**عبارة واضحة تذكر المبلغ والسياق بالتحديد**، بدلاً من تذكير عام يترك الباب مفتوحاً للتأجيل. الإحراج يحصل عادة بسبب غياب هذين العنصرين معاً، لا بسبب طلب الفلوس نفسه.
 
 ## لماذا يصعب طلب الفلوس من الأصدقاء؟
 
@@ -408,6 +408,12 @@ Choosing how to buy drinking water jugs in a shared house depends on how similar
 
 ### 5. تذكير مباشر لكن بأدب لمن تأخر طويلاً
 "ودّي أذكّرك بنصيبي من [البند]، ما شفت إشعار التحويل بعد، خله ببالك وقت ما يصير عندك مجال."
+
+## سجّلها قبل ما تطلبها
+
+قبل إرسال أي من الرسائل الخمس أعلاه، سجّل المصروف في Diviso فور حدوثه، بالمبلغ ومن دفعه ونصيب كل شخص. بهذه الطريقة يعرض لك التطبيق رصيداً واضحاً يوضح من يدين لمن، فتصبح الرسالة تذكيراً برصيد موجود أمامك، لا طلباً تعتمد فيه على الذاكرة.
+
+**سوّ مجموعتك وأضف أول مصروف:** <a href="https://www.diviso.app/download?ct=blog_ask_friend_to_pay_back_money_polite" target="_blank" rel="noopener noreferrer">جرّب Diviso الآن</a>.
 
 ## لماذا يساعد تسجيل المبلغ وقت المصروف نفسه؟
 
@@ -446,7 +452,7 @@ Choosing how to buy drinking water jugs in a shared house depends on how similar
     contentEn: `
 ## The Short Answer
 
-The best way to ask a friend to pay you back without awkwardness combines **two specific timings** (close to when the expense itself happened, or right before a new occasion that needs another payment) with **a clear script that names the amount and context specifically**, instead of a vague reminder that leaves room to put it off. The awkwardness usually comes from missing both of these elements together, not from asking for the money itself.
+Asking a friend to pay you back without awkwardness comes down to combining **two specific timings** (close to when the expense itself happened, or right before a new occasion that needs another payment) with **a clear script that names the amount and context specifically**, instead of a vague reminder that leaves room to put it off. The awkwardness usually comes from missing both of these elements together, not from asking for the money itself.
 
 ## Why Is It Hard to Ask Friends for Money Back?
 
@@ -481,6 +487,12 @@ If several small amounts have built up over a period, set a fixed monthly date (
 
 ### 5. A Direct But Polite Reminder for Someone Who's Taken a While
 "Just a reminder about my share of [the item] — I haven't seen a transfer yet, whenever works for you."
+
+## Log It Before You Ask
+
+Before sending any of the five messages above, log the expense in Diviso the moment it happens, with the amount, who paid, and each person's share. That way, the app shows you a clear balance of who owes whom, turning the message into a reminder about a balance already in front of you, not a request you're relying on memory for.
+
+**Create your group and add your first expense:** <a href="https://www.diviso.app/download?ct=blog_ask_friend_to_pay_back_money_polite" target="_blank" rel="noopener noreferrer">Try Diviso now</a>.
 
 ## Why Does Logging the Amount at the Time of the Expense Help?
 

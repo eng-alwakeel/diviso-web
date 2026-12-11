@@ -86,7 +86,7 @@ export const blogArticles: BlogArticle[] = [
 
 ## كيف يساعد Diviso في هذا الموقف؟
 
-- ✅ تسجيل الحجز كمصروف واحد، مع تقسيم التذاكر والرسوم الثابتة كل بطريقته المناسبة
+- ✅ تسجيل الحجز كمصروف واحد بقسمة «مبالغ» أو «نسبة %»، مع إدخال نصيب كل شخص (تذكرته + حصته من الرسم الثابت)
 - ✅ عرض نصيب كل شخص بوضوح فور الحجز، لا بعد السفر
 - ✅ واجهة عربية أصلية وريال سعودي
 
@@ -167,7 +167,7 @@ Documenting payments as they happen prevents later disputes over who actually se
 
 ## How Diviso Helps With This
 
-- ✅ Logs the booking as one expense, splitting tickets and flat fees each in the way that fits them
+- ✅ Logs the booking as one expense with the "Amounts" or "Percent %" split, where you enter each person's share (their ticket plus their part of the flat fee)
 - ✅ Clearly shows each person's share right after booking, not after the trip
 - ✅ A native Arabic interface and Saudi Riyal
 

@@ -1305,10 +1305,10 @@ Splitting rent in a shared house doesn't need one method that fits every situati
   },
   {
     slug: "how-to-split-expenses-with-friends-guide",
-    title: "كيف أقسم المصاريف مع أصدقائي؟ دليل الطرق الثلاث بالأمثلة",
-    titleEn: "How to Split Expenses With Friends: The 3 Methods Explained",
-    description: "توجد 3 طرق أساسية لتقسيم المصاريف مع الأصدقاء بعدل: التقسيم بالتساوي، التقسيم بالنسبة (حصة أو ملكية)، والتقسيم حسب الاستهلاك الفعلي. اختيار الطريقة الصحيحة يعتمد على طبيعة المصروف نفسه. دليل عملي بمثال مقارن وروابط لحالات شائعة.",
-    descriptionEn: "There are 3 core methods for splitting expenses with friends fairly: an equal split, a proportional split (by share or ownership), and a usage-based split. Which one is fair depends on the nature of the expense itself. A practical guide with a comparative example and links to common scenarios.",
+    title: "كيف أقسم المصاريف مع أصدقائي؟ 3 طرق عادلة بمثال رحلة وسكن",
+    titleEn: "How to Split Expenses With Friends: 3 Fair Methods With a Trip and Flat Example",
+    description: "تقسيم المصروفات بالتساوي، أو بالنسبة، أو حسب الاستهلاك؟ متى تناسب كل طريقة، مع مثال بالأرقام لرحلة وسكن مشترك، ومين يحوّل لمين في النهاية.",
+    descriptionEn: "Equal, proportional or by usage? When each method fits, with a worked trip and shared-flat example and who pays whom at the end.",
     keywords: ["كيف أقسم المصاريف مع أصدقائي", "طرق تقسيم المصاريف بين الأصدقاء", "تقسيم المصاريف بالتساوي أو بالنسبة", "أفضل طريقة لتقسيم الفلوس مع الأصدقاء", "تقسيم تكلفة مشتركة بين مجموعة", "كيف نحدد طريقة تقسيم المصروف"],
     keywordsEn: ["how to split expenses with friends", "ways to split costs with a group", "equal split vs proportional split", "best method to split shared expenses", "how to divide a shared cost fairly", "splitting bills with friends methods"],
     category: "guides",
@@ -1317,7 +1317,7 @@ Splitting rent in a shared house doesn't need one method that fits every situati
     content: `
 ## الإجابة المختصرة
 
-توجد **3 طرق أساسية** لتقسيم أي مصروف مشترك مع الأصدقاء بعدل: **التقسيم بالتساوي** (كل شخص يدفع نفس المبلغ)، **التقسيم بالنسبة** (كل شخص يدفع حسب حصته أو ملكيته أو عدد ضيوفه)، و**التقسيم حسب الاستهلاك الفعلي** (كل شخص يدفع مقابل ما استخدمه بالضبط). لا توجد طريقة واحدة "صحيحة دائماً" — الطريقة العادلة تعتمد على **طبيعة المصروف نفسه**: هل الجميع استفاد منه بالتساوي؟ هل حصص المشاركين فيه مختلفة أصلاً؟ أم أن الاستخدام الفعلي يختلف من شخص لآخر؟
+تقسيم المصروفات مع الأصدقاء بعدل يعتمد على **3 طرق أساسية**: **التقسيم بالتساوي** (كل شخص يدفع نفس المبلغ)، **التقسيم بالنسبة** (كل شخص يدفع حسب حصته أو ملكيته أو عدد ضيوفه)، و**التقسيم حسب الاستهلاك الفعلي** (كل شخص يدفع مقابل ما استخدمه بالضبط). لا توجد طريقة واحدة "صحيحة دائماً" — الطريقة العادلة تعتمد على **طبيعة المصروف نفسه**: هل الجميع استفاد منه بالتساوي؟ هل حصص المشاركين فيه مختلفة أصلاً؟ أم أن الاستخدام الفعلي يختلف من شخص لآخر؟
 
 ## الطريقة الأولى: التقسيم بالتساوي
 

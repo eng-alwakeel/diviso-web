@@ -373,7 +373,15 @@ Choosing how to buy drinking water jugs in a shared house depends on how similar
     content: `
 ## الإجابة المختصرة
 
-طلب فلوسك من صديقك بدون إحراج يعتمد على الجمع بين **توقيتين محددين** (قريب من وقت المصروف نفسه، أو قبل مناسبة جديدة تحتاج دفعة إضافية) و**عبارة واضحة تذكر المبلغ والسياق بالتحديد**، بدلاً من تذكير عام يترك الباب مفتوحاً للتأجيل. الإحراج يحصل عادة بسبب غياب هذين العنصرين معاً، لا بسبب طلب الفلوس نفسه.
+أسلوب طلب الفلوس بدون إحراج هو إرسال رسالة محددة تذكر المبلغ وتاريخه بوضوح، بدل تذكير عام مفتوح. هذا يعتمد على الجمع بين **توقيتين محددين** (قريب من وقت المصروف نفسه، أو قبل مناسبة جديدة تحتاج دفعة إضافية) و**عبارة واضحة تذكر المبلغ والسياق بالتحديد**، بدلاً من تذكير عام يترك الباب مفتوحاً للتأجيل. الإحراج يحصل عادة بسبب غياب هذين العنصرين معاً، لا بسبب طلب الفلوس نفسه.
+
+## كيف تطلب فلوسك من شخص بدون إحراج؟ (رسالة واتساب جاهزة)
+
+### رسالة لشخص اطلبه فلوس
+"السلام عليكم، حبيت أذكّرك بمبلغ [المبلغ] الخاص بـ[السبب] بتاريخ [التاريخ]، تقدر ترسله لي وقت ما يصير عندك مجال؟ وتسلم."
+
+### رسالة عامة لتذكير سريع
+"بس تذكير بسيط بمبلغ [المبلغ] من [السبب]، أرسله لي إذا تقدر، ولك الشكر."
 
 ## لماذا يصعب طلب الفلوس من الأصدقاء؟
 
@@ -411,9 +419,9 @@ Choosing how to buy drinking water jugs in a shared house depends on how similar
 
 ## سجّلها قبل ما تطلبها
 
-قبل إرسال أي من الرسائل الخمس أعلاه، سجّل المصروف في Diviso فور حدوثه، بالمبلغ ومن دفعه ونصيب كل شخص. بهذه الطريقة يعرض لك التطبيق رصيداً واضحاً يوضح من يدين لمن، فتصبح الرسالة تذكيراً برصيد موجود أمامك، لا طلباً تعتمد فيه على الذاكرة.
+قبل إرسال أي رسالة من الرسائل أعلاه، سجّل المصروف في Diviso فور حدوثه بالمبلغ ومين دفعه. كل واحد يشوف كم له وكم عليه، ومين يحوّل لمين، فتصبح رسالتك تذكيراً برصيد واضح أمامك، لا طلباً تعتمد فيه على الذاكرة.
 
-**سوّ مجموعتك وأضف أول مصروف:** <a href="https://www.diviso.app/download?ct=blog_ask_friend_to_pay_back_money_polite" target="_blank" rel="noopener noreferrer">جرّب Diviso الآن</a>.
+**سوّ مجموعتك وارمِ الرابط بالقروب:** <a href="https://www.diviso.app/download?ct=blog_ask_friend_to_pay_back_money_polite" target="_blank" rel="noopener noreferrer">جرّب Diviso الآن</a>.
 
 ## لماذا يساعد تسجيل المبلغ وقت المصروف نفسه؟
 
@@ -443,6 +451,12 @@ Choosing how to buy drinking water jugs in a shared house depends on how similar
 ### ماذا أفعل إذا تجاهل صديقي التذكير المتكرر؟
 انتقل لتذكير مباشر لكن بأدب يذكر المبلغ بوضوح دون تكرار الصيغة نفسها عدة مرات، مع إبقاء سجل واضح للمبلغ يسهّل المتابعة.
 
+### رسالة لشخص اطلبه فلوس
+اذكر المبلغ والسبب والتاريخ بوضوح، واطلب التحويل في وقت يناسبه بدل تحديد موعد ضيق، مثل: "حبيت أذكّرك بمبلغ [المبلغ] الخاص بـ[السبب] بتاريخ [التاريخ]، تقدر ترسله لي وقت ما يصير عندك مجال؟"
+
+### كيف تطلب فلوسك من شخص؟
+اختر توقيتاً قريباً من المصروف نفسه أو قبل مناسبة جديدة، وأرسل رسالة محددة تذكر المبلغ والسياق بدل تذكير عام مفتوح.
+
 ## الخلاصة
 
 طلب فلوسك من صديق لا يحتاج أن يكون محرجاً: اختر التوقيت المناسب (قريباً من المصروف أو قبل مناسبة جديدة)، استخدم عبارة محددة تذكر المبلغ والسياق، واحتفظ بسجل واضح يمنع أي نقاش لاحق عن المبلغ الصحيح.
@@ -452,7 +466,15 @@ Choosing how to buy drinking water jugs in a shared house depends on how similar
     contentEn: `
 ## The Short Answer
 
-Asking a friend to pay you back without awkwardness comes down to combining **two specific timings** (close to when the expense itself happened, or right before a new occasion that needs another payment) with **a clear script that names the amount and context specifically**, instead of a vague reminder that leaves room to put it off. The awkwardness usually comes from missing both of these elements together, not from asking for the money itself.
+The direct way to ask for your money back without awkwardness is a specific message naming the amount and a clear date, instead of a vague open-ended reminder. This comes down to combining **two specific timings** (close to when the expense itself happened, or right before a new occasion that needs another payment) with **a clear script that names the amount and context specifically**, instead of a vague reminder that leaves room to put it off. The awkwardness usually comes from missing both of these elements together, not from asking for the money itself.
+
+## How Do You Ask Someone for Your Money Back? (Ready WhatsApp Text)
+
+### A message to ask someone for money
+"Hey, just a quick reminder about [the amount] for [the reason] from [the date] — could you send it over whenever's easy for you? Thanks a lot."
+
+### A general quick reminder
+"Just a simple reminder about [the amount] from [the reason]. Send it whenever you can, really appreciate it."
 
 ## Why Is It Hard to Ask Friends for Money Back?
 
@@ -490,9 +512,9 @@ If several small amounts have built up over a period, set a fixed monthly date (
 
 ## Log It Before You Ask
 
-Before sending any of the five messages above, log the expense in Diviso the moment it happens, with the amount, who paid, and each person's share. That way, the app shows you a clear balance of who owes whom, turning the message into a reminder about a balance already in front of you, not a request you're relying on memory for.
+Before sending any of the messages above, log the expense in Diviso the moment it happens, with the amount and who paid it. Everyone sees what they're owed and what they owe, and who should transfer to whom, turning your message into a reminder about a clear balance already in front of you, not a request you're relying on memory for.
 
-**Create your group and add your first expense:** <a href="https://www.diviso.app/download?ct=blog_ask_friend_to_pay_back_money_polite" target="_blank" rel="noopener noreferrer">Try Diviso now</a>.
+**Set up your group and drop the link in the chat:** <a href="https://www.diviso.app/download?ct=blog_ask_friend_to_pay_back_money_polite" target="_blank" rel="noopener noreferrer">Try Diviso now</a>.
 
 ## Why Does Logging the Amount at the Time of the Expense Help?
 
@@ -521,6 +543,12 @@ Mention the exact amount (or share) and the specific context (which expense and 
 
 ### What if my friend keeps ignoring repeated reminders?
 Move to a direct but polite reminder that clearly states the amount, without repeating the same wording multiple times, while keeping a clear record of the amount to make following up easier.
+
+### A message to ask someone for money
+State the amount, the reason, and the date clearly, and ask them to send it whenever suits them instead of setting a tight deadline, like: "Just a reminder about [the amount] for [the reason] from [the date] — could you send it whenever's easy for you?"
+
+### How do you ask someone for your money back?
+Pick a timing close to the expense itself or right before a new occasion, and send a specific message naming the amount and context instead of a vague open-ended reminder.
 
 ## Conclusion
 

@@ -16,6 +16,166 @@ export interface BlogArticle {
 
 export const blogArticles: BlogArticle[] = [
   {
+    slug: "split-shared-online-grocery-cart-roommates",
+    title: "سلة بقالة أونلاين واحدة للسكن المشترك: كيف تقسمونها حسب طلب كل واحد؟",
+    titleEn: "One Shared Online Grocery Cart for Roommates: How to Split It by What Each Person Ordered",
+    description: "عند طلب سلة بقالة أو توصيل واحدة للسكن المشترك، نصيب كل شخص يشمل قيمة أصنافه الفعلية وحصته من رسوم التوصيل الثابتة، لا الإجمالي بالتساوي. دليل عملي بمثال بالنسب لثلاثة زملاء يطلبون سلة واحدة.",
+    descriptionEn: "When roommates order one shared grocery or delivery cart, each person's fair share includes the value of what they actually ordered plus a share of the flat delivery fee — not an equal split of the total. A practical guide with a percentage worked example for three roommates sharing one cart.",
+    keywords: ["تقسيم سلة بقالة أونلاين بين الزملاء", "طلب توصيل مشترك للسكن", "من يدفع رسوم التوصيل في الشقة المشتركة", "تقسيم طلب التوصيل حسب كل شخص", "سلة طلبات واحدة للسكن المشترك", "تقسيم فاتورة البقالة الأونلاين بين السكان"],
+    keywordsEn: ["splitting a shared online grocery cart", "roommates one delivery order", "who pays delivery fee shared house", "splitting a grocery delivery order by item", "shared grocery cart roommates", "split online grocery bill roommates"],
+    category: "tips",
+    readTime: 8,
+    publishDate: "2026-12-17",
+    content: `
+## الإجابة المختصرة
+
+سلة الطلب المشتركة للسكن (بقالة أونلاين أو توصيل) تُقسّم بعدل عندما يدفع كل شخص **قيمة ما طلبه فعلياً من السلة**، ثم تُضاف حصته من **رسوم التوصيل والخدمة الثابتة** مقسّمة بالتساوي بين كل من شارك في الطلب — لا بالتساوي على إجمالي الفاتورة كاملة. الفرق الجوهري: رسوم التوصيل رسم ثابت لا يتغير بعدد الأصناف، بينما قيمة أصناف كل شخص تختلف باختلاف ما طلبه.
+
+## لماذا لا تُقسّم فاتورة البقالة الأونلاين بالتساوي؟
+
+- **كل شخص يطلب أصنافاً وكميات مختلفة**: شخص يطلب احتياجات أسبوع كامل، وآخر يطلب صنفين فقط، فقسمة الإجمالي على عدد الأشخاص تُحمّل الطالب القليل تكلفة الطالب الكثير
+- **رسوم التوصيل والخدمة ثابتة**: لا تتغير سواء طلب الشخص صنفاً واحداً أو عشرة، فتُقسّم بالتساوي بين المشاركين بدل احتسابها على كل أصنافهم بالتناسب
+- **بعض الأصناف مشتركة**: منظفات المطبخ أو القهوة التي يستخدمها الجميع لا يجب احتسابها على من أضافها للسلة فقط
+
+## مثال عملي: 3 زملاء يطلبون سلة بقالة واحدة
+
+ثلاثة زملاء سكن أضافوا أصنافهم لسلة توصيل واحدة. قيمة أصناف كل شخص (بدون الرسوم) كانت:
+
+- **الشخص أ**: أصنافه تمثل 45% من إجمالي قيمة الأصناف
+- **الشخص ب**: أصنافه تمثل 35%
+- **الشخص ج**: أصنافه تمثل 20%
+
+بالإضافة لذلك، فُرضت **رسوم توصيل وخدمة ثابتة** لكامل الطلب تساوي 10% من إجمالي قيمة الأصناف — رسم موحد لا يتغير بعدد أصناف كل شخص، فتُقسّم بالتساوي بين الثلاثة (نحو 3.33% لكل شخص من إجمالي قيمة الأصناف).
+
+**إجمالي الفاتورة** = 100% (أصناف) + 10% (رسوم ثابتة) = 110%.
+
+**نصيب كل شخص من الإجمالي**:
+- الشخص أ = 45% (أصنافه) + 3.33% (ثلث الرسم) = 48.33 من 110 ≈ **43.9%**
+- الشخص ب = 35% + 3.33% = 38.33 من 110 ≈ **34.8%**
+- الشخص ج = 20% + 3.33% = 23.33 من 110 ≈ **21.2%**
+
+لو قُسّمت الفاتورة بالتساوي على الثلاثة بدل هذا الحساب، كل شخص يدفع 36.7% من الإجمالي — أي أن الشخص ج كان سيدفع 36.7% بدلاً من نصيبه الفعلي 21.2%، زيادة تقارب 73% عن نصيبه الحقيقي، بينما الشخص أ كان سيدفع 36.7% فقط بدلاً من 43.9% المستحقة عليه فعلياً. هذا الفرق هو بالضبط ما تصححه القسمة حسب ما طلب كل واحد.
+
+## ماذا عن الأصناف المشتركة التي يستخدمها الجميع؟
+
+لو ضمّت السلة أصنافاً للمطبخ المشترك (صابون أطباق، قهوة، منظفات عامة)، الأعدل فصلها عن أصناف كل شخص الشخصية منذ البداية، وتقسيمها بالتساوي بين كل من يستخدم المطبخ المشترك — لا احتسابها على من أضافها للسلة فقط لأنه صادف أنه من طلبها.
+
+## خطوات عملية قبل الطلب وبعده
+
+### الخطوة 1: سجّلوا من طلب أي صنف أثناء تجهيز السلة
+أسهل طريقة تجنب النزاع لاحقاً: كل شخص يرسل قائمة أصنافه قبل إضافتها للسلة الواحدة، بدل محاولة تذكّر ذلك بعد وصول الطلب.
+
+### الخطوة 2: افصلوا الأصناف المشتركة عن الشخصية من البداية
+حددوا مسبقاً أي الأصناف للمطبخ المشترك وأيها شخصي، حتى لا يصبح هذا موضع جدل عند الحساب.
+
+### الخطوة 3: احسبوا نصيب كل شخص فور وصول الفاتورة النهائية
+لا تنتظروا حتى الطلب التالي؛ احسبوا قيمة أصناف كل شخص وحصته من رسوم التوصيل مباشرة بعد تأكيد الطلب.
+
+## أخطاء شائعة عند تقسيم سلة التوصيل المشتركة
+
+- **قسمة الفاتورة بالتساوي** رغم أن كميات طلب كل شخص متفاوتة بشكل كبير
+- **تجاهل فصل الأصناف المشتركة عن الشخصية** مما يجعل من طلبها يتحمّلها وحده
+- **تأجيل التحصيل لحين الطلب التالي**، فتتراكم الحصص ويصعب تتبعها
+
+## كيف يساعد Diviso في هذا الموقف؟
+
+- ✅ تحدد مين يشارك في كل مصروف، فتفصلون الأصناف المشتركة عن الشخصية بسهولة
+- ✅ تسجيل الطلب كمصروف واحد بقسمة «مبالغ»، بإدخال نصيب كل شخص (قيمة أصنافه + حصته من رسوم التوصيل)
+- ✅ كل واحد يشوف كم له وكم عليه، ومين يحوّل لمين
+
+## أسئلة شائعة
+
+### كيف نقسم سلة البقالة الأونلاين بين الزملاء؟
+كل شخص يدفع قيمة الأصناف التي طلبها فعلياً، بالإضافة لحصته من رسوم التوصيل والخدمة الثابتة مقسّمة بالتساوي بين كل من شارك في الطلب، لا بالتساوي على إجمالي الفاتورة.
+
+### من يدفع رسوم التوصيل في الطلب المشترك؟
+رسوم التوصيل والخدمة الثابتة تُقسّم بالتساوي بين كل من شارك في السلة، لأنها لا تتغير بعدد أو قيمة أصناف كل شخص.
+
+### كيف نتعامل مع الأصناف المشتركة داخل نفس السلة؟
+تُفصل عن أصناف كل شخص الشخصية وتُقسّم بالتساوي بين كل من يستخدم المطبخ المشترك، بغض النظر عمّن أضافها فعلياً للسلة.
+
+## الخلاصة
+
+سلة البقالة الأونلاين المشتركة للسكن تحتاج حساباً أدق من "اقسموا الفاتورة على عدد الأشخاص": احسبوا قيمة أصناف كل شخص على حدة، وزّعوا رسوم التوصيل الثابتة بالتساوي، وافصلوا الأصناف المشتركة من البداية.
+
+**سوّ مجموعتك وارمِ الرابط بالقروب.**
+    `,
+    contentEn: `
+## The Short Answer
+
+A shared household delivery cart (online groceries or a delivery order) is split fairly when each person pays **the value of what they actually ordered**, plus a share of the **flat delivery and service fees** split equally among everyone who ordered — not an equal split of the total bill. The key difference: delivery fees are a flat charge that doesn't change with the number of items, while each person's item total differs based on what they actually ordered.
+
+## Why an Equal Split Doesn't Work for a Shared Online Grocery Cart
+
+- **Everyone orders different items and quantities**: one person orders a full week's groceries while another orders just two items, so dividing the total by headcount makes the light orderer subsidize the heavy one
+- **Delivery and service fees are flat**: they don't change whether someone ordered one item or ten, so they should be split equally among participants instead of proportionally added to each person's items
+- **Some items are shared**: kitchen staples like dish soap or coffee that everyone uses shouldn't be charged only to whoever happened to add them to the cart
+
+## A Worked Example: 3 Roommates Ordering One Shared Grocery Cart
+
+Three roommates added their items to one shared delivery cart. Each person's item value (before fees) was:
+
+- **Person A**: their items represent 45% of the total item value
+- **Person B**: their items represent 35%
+- **Person C**: their items represent 20%
+
+On top of that, a **flat delivery and service fee** for the whole order equal to 10% of the total item value was charged — a uniform fee that doesn't change based on how many items each person ordered, so it's split equally among the three (about 3.33% each, of the total item value).
+
+**Total bill** = 100% (items) + 10% (flat fee) = 110%.
+
+**Each person's share of the total**:
+- Person A = 45% (their items) + 3.33% (a third of the fee) = 48.33 of 110 ≈ **43.9%**
+- Person B = 35% + 3.33% = 38.33 of 110 ≈ **34.8%**
+- Person C = 20% + 3.33% = 23.33 of 110 ≈ **21.2%**
+
+If the bill were instead split equally among the three, each person would pay 36.7% of the total — meaning Person C would have paid 36.7% instead of their actual 21.2% share, about 73% more than their real amount, while Person A would have paid only 36.7% instead of the 43.9% they actually owe. That gap is exactly what splitting by what each person ordered corrects.
+
+## What About Shared Items Everyone Uses?
+
+If the cart includes items for the shared kitchen (dish soap, coffee, general cleaning supplies), it's fairer to separate them from each person's personal items from the start, and split them equally among everyone who uses the shared kitchen — not charge them to whoever happened to add them to the cart.
+
+## A Practical Path Before and After Ordering
+
+### Step 1: Log Who Ordered What While Building the Cart
+The easiest way to avoid a later dispute: each person sends their item list before it's added to the shared cart, instead of trying to recall it after the order arrives.
+
+### Step 2: Separate Shared Items From Personal Items Upfront
+Agree in advance on which items are for the shared kitchen and which are personal, so it isn't up for debate when it's time to calculate shares.
+
+### Step 3: Calculate Each Person's Share the Moment the Final Bill Arrives
+Don't wait for the next order; calculate each person's item value plus their share of the delivery fee right after the order is confirmed.
+
+## Common Mistakes When Splitting a Shared Delivery Cart
+
+- **Splitting the bill equally** even though order quantities differ significantly between roommates
+- **Ignoring the separation of shared items from personal ones**, leaving whoever added them to bear the cost alone
+- **Delaying collection until the next order**, which lets shares pile up and makes them harder to track
+
+## How Diviso Helps With This
+
+- ✅ Lets you decide who's included in each expense, so separating shared items from personal ones is easy
+- ✅ Logs the order as one expense with the "Amounts" split, where you enter each person's share (their items plus their part of the delivery fee)
+- ✅ Everyone sees what they're owed and what they owe, and who should pay whom
+
+## Frequently Asked Questions
+
+### How do we split a shared online grocery cart between roommates?
+Each person pays the value of the items they actually ordered, plus their share of the flat delivery and service fees split equally among everyone who ordered — not an equal split of the total bill.
+
+### Who pays the delivery fee on a shared order?
+The flat delivery and service fee is split equally among everyone who shared the cart, since it doesn't change based on how many or how valuable each person's items are.
+
+### How do we handle shared items inside the same cart?
+They're separated from each person's personal items and split equally among everyone who uses the shared kitchen, regardless of who actually added them to the cart.
+
+## Conclusion
+
+A shared household online grocery cart needs a more precise calculation than "just divide the bill by headcount": calculate each person's item value individually, split the flat delivery fee equally, and separate shared items from the start.
+
+**Set up your group in Diviso and drop the link in your group chat.**
+    `
+  },
+  {
     slug: "split-group-flight-booking-one-card",
     title: "شخص حجز طيران المجموعة ببطاقته: كيف تُسترد الحصص والرسوم؟",
     titleEn: "One Person Booked the Group's Flights on Their Card: How Do You Recover Shares and Fees?",

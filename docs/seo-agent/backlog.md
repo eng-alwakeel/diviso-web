@@ -14,7 +14,6 @@ Ordered. Status: todo / published. Slugs are suggestions (kebab-case, English).
 | 13 | restaurant-service-charge-split-uk | (EN-led) Service charge and tips: splitting fairly in UK restaurants | tips | todo |
 | 14 | split-shared-kitchen-groceries-staples | المؤونة المشتركة (رز، زيت، قهوة) في السكن: صندوق شهري أم بالتناوب | tips | todo |
 | 15 | track-money-lent-to-family | تسجيل السلف بين الأهل بدون إحراج | tips | todo |
-| 20 | split-shared-online-grocery-cart-roommates | سلة طلبات واحدة للسكن المشترك: التقسيم حسب الطلب ورسوم التوصيل | tips | todo |
 ## Published
 | Slug | Angle (AR/EN) | Category | Published |
 |---|---|---|---|
@@ -27,5 +26,6 @@ Ordered. Status: todo / published. Slugs are suggestions (kebab-case, English).
 | ask-friend-to-pay-back-money-politely | كيف تطالب صديقك بفلوسك بدون إحراج — 5 عبارات جاهزة وتوقيت مناسب | tips | 2026-11-15 |
 | split-shared-drinking-water-gallons-roommates | قوارير الماء (5 جالون) في السكن المشترك: صندوق شهري أم بالدور؟ | tips | 2026-11-22 |
 | split-group-flight-booking-one-card | شخص حجز طيران المجموعة ببطاقته: كيف تُسترد الحصص والرسوم | guides | 2026-12-08 |
+| split-shared-online-grocery-cart-roommates | سلة بقالة أونلاين واحدة للسكن المشترك: التقسيم حسب طلب كل واحد ورسوم التوصيل | tips | 2026-12-17 |
 
 (full history: see docs/seo-agent/log.md)

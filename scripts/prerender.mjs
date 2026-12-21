@@ -46,21 +46,46 @@ async function loadModule(entry) {
 const esc = (s = "") =>
   String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
+// ORD-029: article bodies carry a few hand-written <a> links. esc() turns them
+// into visible "&lt;a href=…" text, so put back the ones we trust — and only
+// those. Runs on already-escaped text, after &quot; was turned back into ".
+//   - whole element only (<a …>text</a>); anything else stays escaped, together
+//     with its own </a>
+//   - attributes: href, target, rel — each at most once, double-quoted
+//   - href: site-relative ("/…", not "//…" or "/\…") or https://www.diviso.app/…
+// "&amp;" inside href stays "&amp;", which is what HTML wants.
+const LINK_ATTRS = /^(?:\s+(?:href|target|rel)="[^"]*")+\s*$/;
+const SAFE_HREF = /^(?:\/(?![/\\])|https:\/\/www\.diviso\.app\/)/;
+function restoreLinks(html) {
+  return html.replace(/&lt;a(\s[^<>]*?)&gt;((?:(?!&lt;a[\s&])[\s\S])*?)&lt;\/a&gt;/g, (whole, attrs, inner) => {
+    if (!LINK_ATTRS.test(attrs)) return whole;
+    const names = [...attrs.matchAll(/\s(href|target|rel)="/g)].map((m) => m[1]);
+    if (new Set(names).size !== names.length) return whole;
+    const href = /\shref="([^"]*)"/.exec(attrs);
+    if (!href || !SAFE_HREF.test(href[1])) return whole;
+    return `<a${attrs.replace(/\s+$/, "")}>${inner}</a>`;
+  });
+}
+
 // Same markdown subset the BlogPost page renders (src/pages/BlogPost.tsx).
 function formatContent(content) {
-  return esc(content.trim())
-    .replace(/&quot;/g, '"')
+  return restoreLinks(esc(content.trim()).replace(/&quot;/g, '"'))
     .replace(/^## (.+)$/gm, "<h2>$1</h2>")
     .replace(/^### (.+)$/gm, "<h3>$1</h3>")
     .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
     .replace(/^- (.+)$/gm, "<li>$1</li>")
     .replace(/(<li>.*<\/li>\n?)+/g, "<ul>$&</ul>")
     .replace(/\n\n/g, "</p><p>")
-    .replace(/^(?!<)(.+)$/gm, "<p>$1</p>")
+    // a line is a paragraph unless it already starts with a block tag; a line
+    // that starts with inline markup (<a>, <strong>) is still a paragraph
+    .replace(/^(?!<\/?(?:h2|h3|ul|li|p)>)(.+)$/gm, "<p>$1</p>")
     .replace(/<p><\/p>/g, "")
     // block elements must not sit inside <p> (the SPA renderer tolerates it; crawlers prefer valid HTML)
     .replace(/<p>\s*(<(?:h2|h3|ul)>)/g, "$1")
     .replace(/(<\/(?:h2|h3|ul)>)\s*<\/p>/g, "$1")
+    // a list that follows a blank line shares its first line with the paragraph
+    // before it, so that line's closing </p> lands after the first <li>
+    .replace(/<\/li><\/p>/g, "</li>")
     .replace(/^<\/p>/, "");
 }
 

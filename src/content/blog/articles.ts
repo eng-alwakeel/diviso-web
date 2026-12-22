@@ -563,19 +563,19 @@ Choosing how to buy drinking water jugs in a shared house depends on how similar
 ## 5 عبارات جاهزة حسب الموقف
 
 ### 1. تذكير سريع بعد المصروف مباشرة
-"يعطيك العافية على اللي دفعته اليوم، بالنسبة لنصيبي من [البند]، أرسل لك المبلغ الآن."
+"دفعت عنك [البند] اليوم، ونصيبك [المبلغ]. حوّله لي وقت ما يناسبك."
 
 ### 2. تذكير بعد مرور وقت
-"تذكرت إني ما سويت تحويل نصيبي من [المناسبة] اللي راحت، خله ببالي أسويه اليوم."
+"باقي نصيبك من [المناسبة]، [المبلغ]. تقدر تحوّله لي هاليومين؟"
 
 ### 3. تذكير قبل مناسبة جديدة
-"قبل ما نرتب لـ[المناسبة الجديدة]، خلني أسوّي حساب [المصروف القديم] الأول عشان نبدأ بصفحة واضحة."
+"قبل ما نرتب لـ[المناسبة الجديدة]، خلنا نقفل حساب [المصروف القديم]: نصيبك [المبلغ]."
 
 ### 4. تذكير لمبلغ متراكم من عدة مرات
-"جمعت حساب كل المرات اللي سويناها الفترة اللي راحت، خلنا نسوي تحويل واحد يسهّل علينا الاثنين."
+"جمعت حساب آخر كم طلعة، وطلع نصيبك [المبلغ]. حوّله مرة وحدة ونبدأ من جديد."
 
 ### 5. تذكير مباشر لكن بأدب لمن تأخر طويلاً
-"ودّي أذكّرك بنصيبي من [البند]، ما شفت إشعار التحويل بعد، خله ببالك وقت ما يصير عندك مجال."
+"أذكّرك بنصيبك من [البند]، [المبلغ]. ما وصلني التحويل للحين، متى يناسبك؟"
 
 ## سجّلها قبل ما تطلبها
 
@@ -603,7 +603,7 @@ Choosing how to buy drinking water jugs in a shared house depends on how similar
 ## أسئلة شائعة
 
 ### متى الوقت الأنسب لتذكير صديقي بالفلوس؟
-الأفضل خلال 24 إلى 48 ساعة من المصروف نفسه، أو قبل مناسبة جديدة تحتاج دفعة إضافية، لأن التذكير في هذين السياقين يبدو تسوية حساب طبيعية لا طلباً منفصلاً.
+خلال 24 إلى 48 ساعة من المصروف نفسه، أو قبل مناسبة جديدة تحتاج دفعة إضافية، لأن التذكير في هذين السياقين يبدو تسوية حساب طبيعية لا طلباً منفصلاً.
 
 ### هل أذكر المبلغ بالضبط أم أترك الأمر عاماً؟
 اذكر المبلغ أو النسبة والسياق بالتحديد (أي مصروف ومتى)، لأن التذكير العام يسهّل تأجيله من الطرف الآخر مقارنة برسالة محددة.
@@ -656,19 +656,19 @@ If several small amounts have built up over a period, set a fixed monthly date (
 ## 5 Ready Scripts for Different Situations
 
 ### 1. A Quick Reminder Right After the Expense
-"Thanks for covering that today — for my share of [the item], I'll send it over now."
+"I covered [the item] for you today. Your share is [amount], send it over whenever suits you."
 
 ### 2. A Reminder After Some Time Has Passed
-"Just remembered I never transferred my share from [the occasion] — noting it down to sort out today."
+"Your share from [the occasion] is still open: [amount]. Could you send it in the next couple of days?"
 
 ### 3. A Reminder Before a New Occasion
-"Before we plan [the new occasion], let me settle [the old expense] first so we start with a clean slate."
+"Before we plan [the new occasion], let's close out [the old expense]. Your share is [amount]."
 
 ### 4. A Reminder for an Amount That's Built Up Over Several Times
-"I added up everything from the last few times we did this — let's do one transfer to make it easier for both of us."
+"I added up our last few outings and your share comes to [amount]. One transfer and we're even."
 
 ### 5. A Direct But Polite Reminder for Someone Who's Taken a While
-"Just a reminder about my share of [the item] — I haven't seen a transfer yet, whenever works for you."
+"A reminder about your share of [the item], [amount]. I haven't received it yet. When works for you?"
 
 ## Log It Before You Ask
 
@@ -696,7 +696,7 @@ The lack of an immediate record is the biggest cause of later disagreement over 
 ## Frequently Asked Questions
 
 ### When's the best time to remind a friend about money they owe me?
-Ideally within 24 to 48 hours of the expense itself, or right before a new occasion that needs another payment, since a reminder in either context feels like a natural settle-up rather than a separate request.
+Within 24 to 48 hours of the expense itself, or right before a new occasion that needs another payment, since a reminder in either context feels like a natural settle-up rather than a separate request.
 
 ### Should I mention the exact amount, or keep it general?
 Mention the exact amount (or share) and the specific context (which expense and when), since a vague reminder makes it easier for the other person to put off compared to a specific message.
@@ -1522,6 +1522,30 @@ Splitting rent in a shared house doesn't need one method that fits every situati
 
 **الخلاصة من المثال**: نفس الرحلة الواحدة تحتاج لثلاث طرق تقسيم مختلفة حسب طبيعة كل مصروف على حدة، لا طريقة واحدة تُطبَّق على كل شيء.
 
+## مثال سكن مشترك بالأرقام: مين يحوّل لمين؟
+
+ثلاثة شركاء سكن (أ، ب، ج) يتقاسمون فاتورتين منفصلتين كل شهر: الإيجار، والإنترنت والتنظيف.
+
+- **الإيجار** يمثّل 85% من إجمالي مصاريف الشهر، ويُقسّم حسب مساحة الغرفة بنسبة 40% / 30% / 30% لـ أ، ب، ج على التوالي → أ يتحمّل 34% من الإجمالي، ب 25.5%، ج 25.5%.
+- **الإنترنت والتنظيف** يمثلان معاً 15% من إجمالي مصاريف الشهر، ويُقسّمان بالتساوي بين الثلاثة → 5% لكل شخص من الإجمالي.
+
+**نصيب كل شخص من إجمالي الشهر** (الإيجار + الإنترنت والتنظيف معاً):
+- أ = 34% + 5% = **39%**
+- ب = 25.5% + 5% = **30.5%**
+- ج = 25.5% + 5% = **30.5%**
+(المجموع = 100%)
+
+**من دفع فعلياً هذا الشهر؟** أ دفع الإيجار كاملاً (85%)، ب دفع الإنترنت والتنظيف كاملاً (15%)، وج لم يدفع شيئاً مباشرة.
+
+**الرصيد النهائي لكل شخص** (ما دفعه فعلياً ناقص نصيبه):
+- أ = 85% − 39% = **+46%** (له على المجموعة)
+- ب = 15% − 30.5% = **−15.5%** (عليه للمجموعة)
+- ج = 0% − 30.5% = **−30.5%** (عليه للمجموعة)
+
+**من يحوّل لمين؟** ب يحوّل لـ أ 15.5% من إجمالي الشهر، وج يحوّل لـ أ 30.5% من إجمالي الشهر — بهذا يستلم أ إجمالي 46% التي يستحقها، دون أي تحويل إضافي بين ب وج.
+
+ملاحظة: الإيجار والإنترنت والتنظيف مصروفان منفصلان، كل منهما له طريقة تقسيمه الخاصة (الإيجار بالنسبة، الإنترنت والتنظيف بالتساوي) ثم تُجمع الحصص لحساب الرصيد النهائي — لا يصح افتراض طريقة تقسيم واحدة لكل المصاريف المشتركة في نفس الشهر.
+
 ## كيف تختار الطريقة الصحيحة لكل مصروف؟
 
 - **هل استفاد الجميع بنفس القدر تقريباً، بصرف النظر عن التفاصيل الصغيرة؟** → التقسيم بالتساوي
@@ -1556,7 +1580,7 @@ Splitting rent in a shared house doesn't need one method that fits every situati
 
 تقسيم المصاريف مع الأصدقاء بعدل لا يحتاج لطريقة واحدة تُطبَّق على كل شيء: حدّدوا طبيعة كل مصروف على حدة، واختاروا بين التقسيم بالتساوي، بالنسبة، أو حسب الاستهلاك الفعلي بما يناسبه.
 
-**جرب Diviso الآن وطبّق طريقة التقسيم الصحيحة لكل مصروف مع أصدقائك بسهولة.**
+**سوّ مجموعتك وارمِ الرابط بالقروب.**
     `,
     contentEn: `
 ## Quick Answer
@@ -1606,6 +1630,30 @@ Only one of the four used international roaming at an extra cost. This amount is
 
 **The takeaway from this example**: the same single trip needs three different split methods depending on each expense's own nature, not one method applied to everything.
 
+## A Shared Flat Example With Numbers: Who Pays Whom?
+
+Three flatmates (A, B, C) split two separate monthly expenses: rent, and internet plus cleaning.
+
+- **Rent** makes up 85% of the month's total expenses, split by room size at 40% / 30% / 30% for A, B, and C respectively → A carries 34% of the total, B 25.5%, C 25.5%.
+- **Internet and cleaning** together make up 15% of the month's total, split equally among the three → 5% each of the total.
+
+**Each person's share of the month's total** (rent plus internet and cleaning combined):
+- A = 34% + 5% = **39%**
+- B = 25.5% + 5% = **30.5%**
+- C = 25.5% + 5% = **30.5%**
+(Total = 100%)
+
+**Who actually paid this month?** A paid the full rent (85%), B paid the full internet and cleaning bill (15%), and C paid nothing directly.
+
+**Each person's final balance** (what they actually paid minus their share):
+- A = 85% − 39% = **+46%** (owed by the group)
+- B = 15% − 30.5% = **−15.5%** (owes the group)
+- C = 0% − 30.5% = **−30.5%** (owes the group)
+
+**Who pays whom?** B transfers 15.5% of the month's total to A, and C transfers 30.5% of the month's total to A — this way A receives the full 46% they're owed, with no extra transfer needed between B and C.
+
+Note: rent and internet/cleaning are two separate expenses, each with its own split method (rent proportionally, internet and cleaning equally), and the shares are then combined to calculate the final balance — one split method shouldn't be assumed for every shared expense in the same month.
+
 ## How Do You Choose the Right Method for Each Expense?
 
 - **Did everyone benefit roughly equally, regardless of small details?** → The equal split
@@ -1640,7 +1688,7 @@ Yes, and that's actually the normal situation in most cases: each expense within
 
 Splitting expenses with friends fairly doesn't require one method applied to everything: determine each expense's nature on its own, and choose between an equal, proportional, or usage-based split as fits it best.
 
-**Try Diviso now and apply the right split method for every expense with your friends, easily.**
+**Set up your group and drop the link in the chat.**
     `
   },
   {

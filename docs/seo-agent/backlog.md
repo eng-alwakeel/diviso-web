@@ -10,7 +10,6 @@ Ordered. Status: todo / published. Slugs are suggestions (kebab-case, English).
 | 7 | split-graduation-party-cost-families | حفلة تخرج مشتركة بين عدة عائلات | guides | todo |
 | 8 | split-house-cleaner-cost-roommates | عاملة التنظيف في الشقة المشتركة: تقسيم حسب الغرف | tips | todo |
 | 11 | split-council-tax-flatmates-uk | (EN-led) How to split council tax with flatmates (incl. student exemption) | guides | todo |
-| 12 | split-energy-bill-flatmates-uk | (EN-led) Splitting gas & electricity with flatmates when one works from home | guides | todo |
 | 13 | restaurant-service-charge-split-uk | (EN-led) Service charge and tips: splitting fairly in UK restaurants | tips | todo |
 | 14 | split-shared-kitchen-groceries-staples | المؤونة المشتركة (رز، زيت، قهوة) في السكن: صندوق شهري أم بالتناوب | tips | todo |
 | 15 | track-money-lent-to-family | تسجيل السلف بين الأهل بدون إحراج | tips | todo |
@@ -27,5 +26,6 @@ Ordered. Status: todo / published. Slugs are suggestions (kebab-case, English).
 | split-shared-drinking-water-gallons-roommates | قوارير الماء (5 جالون) في السكن المشترك: صندوق شهري أم بالدور؟ | tips | 2026-11-22 |
 | split-group-flight-booking-one-card | شخص حجز طيران المجموعة ببطاقته: كيف تُسترد الحصص والرسوم | guides | 2026-12-08 |
 | split-shared-online-grocery-cart-roommates | سلة بقالة أونلاين واحدة للسكن المشترك: التقسيم حسب طلب كل واحد ورسوم التوصيل | tips | 2026-12-17 |
+| split-energy-bill-flatmates-uk | (EN-led) Splitting gas & electricity with flatmates when one works from home: standing charge equal + usage by % | guides | 2026-12-24 |
 
 (full history: see docs/seo-agent/log.md)

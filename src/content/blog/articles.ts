@@ -16,6 +16,174 @@ export interface BlogArticle {
 
 export const blogArticles: BlogArticle[] = [
   {
+    slug: "split-energy-bill-flatmates-uk",
+    title: "كيف تُقسَّم فاتورة الغاز والكهرباء بين شركاء السكن في بريطانيا؟ رسم ثابت + نصيب استهلاك",
+    titleEn: "Splitting the Gas and Electricity Bill With Flatmates When One Works From Home (UK)",
+    description: "فاتورة الغاز والكهرباء بين شركاء السكن تتكون من جزئين: رسم ثابت يُقسّم بالتساوي، واستهلاك فعلي يُقسّم حسب نسبة كل شخص. دليل عملي بمثال بالنسب لشريكين أحدهما يعمل من المنزل.",
+    descriptionEn: "A UK energy bill has two parts: a fixed standing charge split equally, and usage cost split by each person's share. A practical guide with a percentage worked example for two flatmates when one works from home.",
+    keywords: ["تقسيم فاتورة الكهرباء بين شركاء السكن", "تقسيم فاتورة الغاز في الشقة المشتركة", "من يدفع أكثر إذا يعمل من المنزل", "الرسم الثابت في فاتورة الطاقة كيف يقسم", "تقسيم فواتير بريطانيا بين الشركاء", "فاتورة الكهرباء والعمل من المنزل"],
+    keywordsEn: ["splitting energy bill with flatmates UK", "gas and electricity bill flatshare", "standing charge split flatmates", "who pays more if working from home bills", "splitting utility bills UK flatshare", "energy bill split working from home"],
+    category: "guides",
+    readTime: 9,
+    publishDate: "2026-12-24",
+    content: `
+## الإجابة المختصرة
+
+فاتورة الغاز والكهرباء بين شركاء السكن في بريطانيا، خصوصاً لما واحد يعمل من المنزل، تُقسّم بعدل بتقسيمها لجزئين منفصلين: **الرسم الثابت** (standing charge) الذي لا يتغير بكمية الاستخدام يُقسّم بالتساوي بين الجميع، و**تكلفة الاستهلاك الفعلي** (الوحدات المستهلكة) تُقسّم حسب نسبة استخدام كل شخص. من يعمل من المنزل طول النهار يستهلك كهرباء وتدفئة أكثر من زميله الذي يخرج للعمل أغلب اليوم، فنصيبه من جزء الاستهلاك فقط يكون أعلى، بينما الرسم الثابت يبقى متساوياً للجميع.
+
+## لماذا لا تُقسَّم فاتورة الطاقة بالتساوي ببساطة؟
+
+- فاتورة الطاقة في بريطانيا تتكون من جزئين منفصلين: رسم ثابت يومي يُفرض بغض النظر عن كمية الاستهلاك، وتكلفة الوحدات المستهلكة فعلياً
+- الرسم الثابت لا يتغير سواء استهلك الشخص كهرباء كثيرة أو قليلة، فتقسيمه بالتساوي بين الجميع منطقي
+- تكلفة الاستهلاك تختلف بوضوح بين من يبقى في المنزل طول النهار (يستخدم تدفئة وأجهزة أكثر) ومن يخرج للعمل أغلب الوقت
+
+## مثال عملي: شريكان، أحدهما يعمل من المنزل
+
+شريكا سكن (أ يعمل من المنزل طول أيام الأسبوع، ب يخرج للعمل أغلب الأيام). فاتورة الشهر تتكون من:
+
+- **الرسم الثابت** = 20% من إجمالي الفاتورة، يُقسّم بالتساوي: **10% لكل شخص**
+- **تكلفة الاستهلاك** = 80% من إجمالي الفاتورة، موزعة حسب نسبة استخدام كل شخص: أ يستهلك 65% من الوحدات، ب يستهلك 35%
+
+**نصيب كل شخص من جزء الاستهلاك وحده**:
+- أ = 65% × 80% = **52%** من إجمالي الفاتورة
+- ب = 35% × 80% = **28%** من إجمالي الفاتورة
+
+**نصيب كل شخص الكامل** (الرسم الثابت + الاستهلاك):
+- أ = 10% + 52% = **62%**
+- ب = 10% + 28% = **38%**
+(المجموع = 100%)
+
+لو قُسّمت الفاتورة بالتساوي بينهما بدل هذا الحساب، كل واحد يدفع 50% من الإجمالي — أي أن ب كان سيدفع 50% بدلاً من نصيبه الفعلي 38%، زيادة تقارب 32% عن نصيبه الحقيقي، بينما أ كان سيدفع 50% فقط بدلاً من 62% المستحقة عليه فعلياً.
+
+## كيف تحددون نسبة الاستهلاك بدون عداد منفصل لكل غرفة؟
+
+### الخطوة 1: اتفقوا على نسبة تقديرية قبل وصول أول فاتورة
+بناءً على عدد ساعات الوجود الفعلي في المنزل (ساعات العمل من المنزل مقابل ساعات الغياب للعمل بالخارج)، لا بعد وصول الفاتورة والجدال حول رقمها.
+
+### الخطوة 2: وثّقوا الاتفاق كتابياً منذ البداية
+نسبة متفق عليها كتابياً تمنع الجدال لاحقاً حول "كم كانت النسبة المتفق عليها فعلاً".
+
+### الخطوة 3: راجعوا النسبة كل بضعة أشهر
+خصوصاً مع تغيّر الفصل، لأن استهلاك التدفئة يختلف بشكل كبير بين الشتاء والصيف لمن يبقى في المنزل أغلب اليوم.
+
+## عاملوا الغاز والكهرباء كمصروفين منفصلين
+
+لو كانت الفاتورتان منفصلتين (عداد غاز وعداد كهرباء مستقلان)، الأعدل تسجيلهما كمصروفين منفصلين، كل منهما بنفس منطق التقسيم (رسم ثابت بالتساوي + استهلاك بالنسبة) لكن بنسبته الخاصة. نمط الاستهلاك يختلف بين الاثنين: التدفئة بالغاز ترتفع بشكل أكبر في الشتاء لمن يبقى بالمنزل، بينما الكهرباء (أجهزة، إضاءة، إنترنت) أكثر ثباتاً على مدار السنة.
+
+## ماذا عن فصل الشتاء؟
+
+في أشهر الشتاء، يرتفع استهلاك التدفئة بشكل كبير لمن يبقى في المنزل خلال النهار مقارنة بمن يخرج للعمل، لذا الفرق بين نصيب الشخصين يتسع في الشتاء مقارنة بالصيف. الأفضل مراجعة النسبة المتفق عليها موسمياً بدل تثبيتها طوال السنة دون تغيير.
+
+## أخطاء شائعة عند تقسيم فاتورة الطاقة بين شركاء السكن
+
+- **تقسيم الفاتورة بالتساوي بالكامل**، متجاهلين فرق الاستخدام الفعلي بين من يعمل من المنزل ومن يخرج للعمل
+- **تقسيم الرسم الثابت حسب نسبة الاستهلاك** بدل تقسيمه بالتساوي، رغم أنه لا يتغير بكمية الاستخدام
+- **تثبيت نسبة الاستهلاك طوال السنة** دون مراجعتها مع تغيّر الفصل
+- **معاملة الغاز والكهرباء كفاتورة واحدة بنسبة واحدة** رغم اختلاف نمط استهلاك كل منهما
+
+## كيف يساعد Diviso في هذا الموقف؟
+
+- ✅ تحدد مين يشارك في كل مصروف، فتقسمون الرسم الثابت بالتساوي والاستهلاك بالنسب بشكل منفصل
+- ✅ تسجيل فاتورة الطاقة كمصروف واحد بقسمة «نسبة %»، بإدخال نصيب كل شخص الكامل (الجزء الثابت + جزء الاستهلاك)، وتسجيل الغاز والكهرباء كمصروفين منفصلين لو كانا بعدادين مستقلين
+- ✅ كل واحد يشوف كم له وكم عليه، ومين يحوّل لمين
+
+## أسئلة شائعة
+
+### كيف نقسم فاتورة الغاز والكهرباء إذا واحد يشتغل من البيت؟
+تُقسّم الفاتورة لجزئين: الرسم الثابت يُقسّم بالتساوي بين الجميع، وتكلفة الاستهلاك الفعلي تُقسّم حسب نسبة استخدام كل شخص — فمن يبقى في المنزل أكثر يتحمّل نسبة أعلى من جزء الاستهلاك فقط، لا من الفاتورة كاملة.
+
+### هل الرسم الثابت يُقسّم حسب الاستهلاك أم بالتساوي؟
+الرسم الثابت لا يتغير بكمية الاستهلاك، لذا الأعدل تقسيمه بالتساوي بين جميع السكان بغض النظر عن استخدام كل شخص الفعلي.
+
+### كيف نحدد نسبة استخدام كل شخص بدون عداد منفصل؟
+اتفقوا على نسبة تقديرية بناءً على عدد ساعات الوجود الفعلي في المنزل، ووثّقوها كتابياً، وراجعوها كل بضعة أشهر خصوصاً مع تغيّر الفصل.
+
+## الخلاصة
+
+فاتورة الطاقة بين شركاء السكن في بريطانيا لما واحد يعمل من المنزل تحتاج تقسيماً من جزئين: رسم ثابت متساوٍ للجميع، واستهلاك فعلي بنسبة كل شخص — لا قسمة واحدة بالتساوي على كل شيء، ومراجعة النسبة موسمياً مع تغيّر الاستهلاك.
+
+**سوّ مجموعتك وارمِ الرابط بالقروب.**
+    `,
+    contentEn: `
+## The Short Answer
+
+Splitting a gas and electricity bill between flatmates in the UK, especially when one person works from home, is fairest when you split it into two separate parts: the **standing charge** (a fixed daily fee that doesn't change with usage) split equally among everyone, and the **actual usage cost** (the units consumed) split by each person's share of usage. Someone who works from home all day uses more heating and electricity than a flatmate who's out at work most of the day, so their share of the usage portion alone should be higher, while the standing charge stays equal for everyone.
+
+## Why Doesn't an Equal Split Work for an Energy Bill?
+
+- A UK energy bill is made up of two separate parts: a daily standing charge that applies regardless of how much is used, and the cost of the units actually consumed
+- The standing charge doesn't change whether someone uses a lot of electricity or very little, so splitting it equally among everyone makes sense
+- Usage cost clearly differs between someone who stays home all day (using more heating and appliances) and someone who's out at work most of the time
+
+## A Worked Example: Two Flatmates, One Working From Home
+
+Two flatmates share a flat (A works from home all week, B is out at work most days). This month's bill breaks down as:
+
+- **The standing charge** = 20% of the total bill, split equally: **10% each**
+- **Usage cost** = 80% of the total bill, split by each person's share of usage: A uses 65% of the units, B uses 35%
+
+**Each person's share of the usage portion alone**:
+- A = 65% × 80% = **52%** of the total bill
+- B = 35% × 80% = **28%** of the total bill
+
+**Each person's full share** (standing charge plus usage):
+- A = 10% + 52% = **62%**
+- B = 10% + 28% = **38%**
+(Total = 100%)
+
+If the bill were split equally instead of this calculation, each person would pay 50% of the total — meaning B would pay 50% instead of their actual 38% share, about 32% more than their real amount, while A would pay only 50% instead of the 62% they actually owe.
+
+## How Do You Work Out a Usage Split Without a Separate Meter Per Room?
+
+### Step 1: Agree on an Estimated Ratio Before the First Bill Arrives
+Base it on actual hours spent at home (hours working from home versus hours away at work), not after the bill arrives and you're arguing over the number.
+
+### Step 2: Put the Agreement in Writing From the Start
+A ratio agreed in writing prevents a later argument over "what the agreed ratio actually was."
+
+### Step 3: Review the Ratio Every Few Months
+Especially as the season changes, since heating usage differs significantly between winter and summer for whoever stays home most of the day.
+
+## Treat Gas and Electricity as Two Separate Bills
+
+If the two bills are separate (independent gas and electricity meters), it's fairer to log them as two separate expenses, each using the same split logic (an equal standing charge plus usage by percentage) but with its own ratio. Usage patterns differ between the two: gas heating rises much more sharply in winter for whoever stays home, while electricity (appliances, lighting, internet) stays more constant throughout the year.
+
+## What About Winter?
+
+During winter months, heating usage rises significantly for whoever stays home during the day compared to whoever's out at work, so the gap between the two shares widens in winter compared to summer. It's better to review the agreed ratio seasonally rather than fixing it for the whole year without any change.
+
+## Common Mistakes When Splitting an Energy Bill Between Flatmates
+
+- **Splitting the whole bill equally**, ignoring the real usage difference between someone working from home and someone who's out at work
+- **Splitting the standing charge by usage share** instead of equally, even though it doesn't change with how much is used
+- **Fixing the usage ratio for the whole year** without reviewing it as the season changes
+- **Treating gas and electricity as one bill with one ratio**, despite their different usage patterns
+
+## How Diviso Helps With This
+
+- ✅ Lets you decide who's included in each expense, so you can split the standing charge equally and the usage separately by percentage
+- ✅ Logs the energy bill as one expense with the "Percent %" split, entering each person's full share (the fixed part plus the usage part), and logs gas and electricity as two separate expenses if they're on independent meters
+- ✅ Everyone sees what they're owed and what they owe, and who should pay whom
+
+## Frequently Asked Questions
+
+### How do we split a gas and electricity bill if one of us works from home?
+Split the bill into two parts: the standing charge split equally among everyone, and the actual usage cost split by each person's share of usage — so whoever stays home more only carries a higher share of the usage portion, not the whole bill.
+
+### Is the standing charge split by usage or equally?
+The standing charge doesn't change with how much is used, so it's fairer to split it equally among everyone in the flat regardless of each person's actual usage.
+
+### How do we work out each person's usage share without a separate meter?
+Agree on an estimated ratio based on actual hours spent at home, put it in writing, and review it every few months, especially as the season changes.
+
+## Conclusion
+
+An energy bill between flatmates in the UK when one works from home needs a two-part split: an equal standing charge for everyone, and actual usage split by each person's share — not one single equal split for everything, and a ratio reviewed seasonally as usage changes.
+
+**Set up your group and drop the link in the chat.**
+    `
+  },
+  {
     slug: "split-shared-online-grocery-cart-roommates",
     title: "سلة بقالة أونلاين واحدة للسكن المشترك: كيف تقسمونها حسب طلب كل واحد؟",
     titleEn: "One Shared Online Grocery Cart for Roommates: How to Split It by What Each Person Ordered",

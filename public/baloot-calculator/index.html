@@ -14,7 +14,7 @@
 <meta property="og:image" content="https://www.diviso.app/social/baloot-og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#12160D">
-<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "حاسبة بلوت", "url": "https://www.diviso.app/baloot-calculator", "applicationCategory": "GameApplication", "operatingSystem": "Any (web browser)", "inLanguage": "ar", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "SAR"}, "publisher": {"@type": "Organization", "name": "Diviso", "url": "https://www.diviso.app/"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "هل حاسبة البلوت مجانية؟", "acceptedAnswer": {"@type": "Answer", "text": "إيه، الحاسبة مجانية بالكامل وتشتغل من المتصفح بدون تسجيل وبدون تحميل."}}, {"@type": "Question", "name": "على أي قوانين تحسب؟", "acceptedAnswer": {"@type": "Answer", "text": "على «اللائحة العامة للعبة البلوت» من الهيئة العامة للترفيه: أبناط الجولة 16 في الحكم و26 في الصن، والصكة تخلص عند 152."}}, {"@type": "Question", "name": "كيف تحسب الدبل والمشاريع؟", "acceptedAnswer": {"@type": "Answer", "text": "المشاريع تتضاعف في الدبل بس، وما تتضاعف في الثري والفور. والبلوت 2 دائماً وما يتضاعف. والتعادل في الدبل خسارة على المدبّل."}}, {"@type": "Question", "name": "متى يحق الدبل في الصن؟", "acceptedAnswer": {"@type": "Answer", "text": "لما يكون الفريق اللي يدبّل عنده 100 أو أقل، والمشتري فوق 100، حسب اللائحة."}}, {"@type": "Question", "name": "تنحفظ الصكة لو قفلت الصفحة؟", "acceptedAnswer": {"@type": "Answer", "text": "إيه، الجولات تنحفظ في جهازك، وتقدر تكمل من نفس المكان أو تبدأ صكة جديدة."}}]}]</script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "حاسبة بلوت", "url": "https://www.diviso.app/baloot-calculator", "applicationCategory": "GameApplication", "operatingSystem": "Any (web browser)", "inLanguage": "ar", "isAccessibleForFree": true, "publisher": {"@type": "Organization", "name": "Diviso", "url": "https://www.diviso.app/"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "هل حاسبة البلوت مجانية؟", "acceptedAnswer": {"@type": "Answer", "text": "إيه، الحاسبة مجانية بالكامل وتشتغل من المتصفح بدون تسجيل وبدون تحميل."}}, {"@type": "Question", "name": "على أي قوانين تحسب؟", "acceptedAnswer": {"@type": "Answer", "text": "على «اللائحة العامة للعبة البلوت» من الهيئة العامة للترفيه: أبناط الجولة 16 في الحكم و26 في الصن، والصكة تخلص عند 152."}}, {"@type": "Question", "name": "كيف تحسب الدبل والمشاريع؟", "acceptedAnswer": {"@type": "Answer", "text": "المشاريع تتضاعف في الدبل بس، وما تتضاعف في الثري والفور. والبلوت 2 دائماً وما يتضاعف. والتعادل في الدبل خسارة على المدبّل."}}, {"@type": "Question", "name": "متى يحق الدبل في الصن؟", "acceptedAnswer": {"@type": "Answer", "text": "لما يكون الفريق اللي يدبّل عنده 100 أو أقل، والمشتري فوق 100، حسب اللائحة."}}, {"@type": "Question", "name": "تنحفظ الصكة لو قفلت الصفحة؟", "acceptedAnswer": {"@type": "Answer", "text": "إيه، الجولات تنحفظ في جهازك، وتقدر تكمل من نفس المكان أو تبدأ صكة جديدة."}}]}]</script>
 <style>
 /* Layout: same sheet as تكلير (rows = صكات الجولة, columns = لنا/لهم), round helper below, rule table for review at the end */
 :root{
@@ -131,6 +131,57 @@ footer a{color:var(--muted)}
     المشاريع تتضاعف في الدبل بس، وما تتضاعف في الثري والفور. والتعادل في الدبل خسارة على المدبّل.
     <br>التعادل في جولة صافية بدون دبل: كل فريق ياخذ اللي له. <a href="https://enjoy.sa/media/j1ofreng/baloot.pdf" rel="noopener" target="_blank" style="color:inherit">اقرأ اللائحة الرسمية</a>.
   </aside>
+
+  <section class="card" id="rules" aria-labelledby="rulesH">
+    <h2 id="rulesH">قوانين اللعب</h2>
+    <p class="muted" style="margin:0;line-height:1.8">أربعة لاعبين في فريقين و32 ورقة (من 7 إلى A). المشتري يختار صن (بلا حكم) أو حكم. الأبناط تتحوّل لقيد: مجموع الجولة 26 في الصن و16 في الحكم، وتنضاف المشاريع. والصكة تخلص عند 152.</p>
+    <h3>قيم الأوراق (الأبناط)</h3>
+    <div class="sheet-wrap"><table>
+      <thead><tr><th>الورقة</th><th>صن / غير الحكم</th><th>الحكم</th></tr></thead>
+      <tbody>
+        <tr><td>A</td><td>11</td><td>11</td></tr>
+        <tr><td>10</td><td>10</td><td>10</td></tr>
+        <tr><td>K</td><td>4</td><td>4</td></tr>
+        <tr><td>Q</td><td>3</td><td>3</td></tr>
+        <tr><td>J</td><td>2</td><td>20</td></tr>
+        <tr><td>9</td><td>0</td><td>14</td></tr>
+        <tr><td>8، 7</td><td>0</td><td>0</td></tr>
+        <tr><td>الأرض (آخر أكلة)</td><td>+10</td><td>+10</td></tr>
+        <tr><td>مجموع الأبناط</td><td>130</td><td>162</td></tr>
+      </tbody></table></div>
+    <ul style="margin:0;padding-inline-start:20px;line-height:1.9">
+      <li>الخمسات: في الصن الـ5 أبناط تنحسب 1، وفي الحكم تنحسب 0.</li>
+      <li>العد يكون للفريق غير المشتري.</li>
+    </ul>
+    <h3>متى يخسر المشتري</h3>
+    <ul style="margin:0;padding-inline-start:20px;line-height:1.9">
+      <li>المشتري يخسر لو مجموعه (القيد مع المشاريع) أقل من مجموع الخصم.</li>
+      <li>لو خسر: ياخذ صفر، والخصم ياخذ المجموع كله (16 أو 26) مع كل المشاريع.</li>
+    </ul>
+    <h3>المضاعفات والحالات الخاصة</h3>
+    <ul style="margin:0;padding-inline-start:20px;line-height:1.9">
+      <li>في الحكم: دبل ×2، وثري ×3، وفور ×4، وقهوة (تنهي الصكة). وفي الصن: دبل بس، ولما يكون الفريق اللي يدبّل عنده 100 أو أقل والمشتري فوق 100.</li>
+      <li>مع الدبل وما فوقه: الفائز ياخذ الجولة كلها × المضاعف. والتعادل في الدبل خسارة على المدبّل.</li>
+      <li>المشاريع تتضاعف في الدبل بس. والبلوت (شايب وبنت الحكم) 2 دائماً وما يتضاعف.</li>
+      <li>الكبوت: 25 في الحكم و44 في الصن، مع مشاريع الفريق اللي كبّت، بدون مضاعفة.</li>
+      <li>فوز المشتري بدون دبل: كل فريق يسجّل قيده ومشاريعه. والتعادل في جولة صافية بدون دبل: كل فريق ياخذ اللي له.</li>
+      <li>القهوة (حكم بس): اللي يفوز بالجولة ياخذ الصكة.</li>
+    </ul>
+    <p class="muted" style="margin:0;line-height:1.8">قيم المشاريع في جدول المرجع فوق. القوانين تختلف بين الشلل، والحاسبة تمشي حسب اللائحة العامة للعبة البلوت.</p>
+    <details lang="en" dir="ltr" style="text-align:left">
+      <summary style="cursor:pointer;font-weight:600">Game rules (English)</summary>
+      <p style="margin:6px 0 0;line-height:1.7">Four players in two teams, with 32 cards (7 to A). The buyer picks Sun (no trump) or Hokm (trump). Card points turn into a score, so a round totals 26 in Sun and 16 in Hokm, plus projects. A game ends at 152.</p>
+      <ul style="margin:6px 0 0;padding-inline-start:20px;line-height:1.7">
+        <li>Card points: A 11, 10 10, K 4, Q 3, J 2 (20 in trump), 9 0 (14 in trump), 8 and 7 zero; the last trick adds 10. Totals: 130 in Sun, 162 in Hokm.</li>
+        <li>Projects (Sun / Hokm): Sira 4 / 2, Fifty 10 / 5, Hundred 20 / 10, Four hundred 40 in Sun only, Baloot (trump K+Q) 2 in Hokm only.</li>
+        <li>The buyer loses when their total (score plus projects) is lower than the other team's: they score zero and the other team takes the whole round with all projects.</li>
+        <li>Hokm allows double ×2, triple ×3, four ×4 and gahwa (ends the game). Sun allows a double only, when the doubling team is at 100 or less and the buyer is over 100.</li>
+        <li>On a double and up the winner takes the whole round × the multiplier; a tie on a double is a loss for the doubler. Projects are doubled on a double only, and Baloot is always 2.</li>
+        <li>Kaboot: 25 in Hokm and 44 in Sun, plus the sweeping team's projects, not multiplied.</li>
+      </ul>
+      <p style="margin:6px 0 0;line-height:1.7">Rules differ between groups. The calculator follows the General Rules of Baloot (General Entertainment Authority).</p>
+    </details>
+  </section>
 
   <section class="card cta" aria-labelledby="ctaH">
     <h2 id="ctaH" style="color:var(--ink);font-size:17px">تلعبون في كشتة أو استراحة؟</h2>

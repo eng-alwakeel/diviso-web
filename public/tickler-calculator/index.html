@@ -15,7 +15,7 @@
 <meta property="og:image" content="https://www.diviso.app/social/tickler-og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#12160D">
-<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "حاسبة تكلير", "url": "https://www.diviso.app/tickler-calculator", "applicationCategory": "GameApplication", "operatingSystem": "Any (web browser)", "inLanguage": "ar", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "SAR"}, "publisher": {"@type": "Organization", "name": "Diviso", "url": "https://www.diviso.app/"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "هل حاسبة التكلير مجانية؟", "acceptedAnswer": {"@type": "Answer", "text": "إيه، مجانية بالكامل وتشتغل من المتصفح بدون تسجيل."}}, {"@type": "Question", "name": "كيف تحسب التكلير الغلط؟", "acceptedAnswer": {"@type": "Answer", "text": "التكلير لازم يكون 43 أو أكثر. لو أقل، اللي قاله ياخذ صفر، واللي دبّل عليه ياخذ رقمه العادي، والباقين أرقامهم."}}, {"@type": "Question", "name": "كيف يشتغل الدبل؟", "acceptedAnswer": {"@type": "Answer", "text": "كل لاعب يدبّل لازم رقمه يكون أعلى من صاحب أعلى رقم لحد الحين، والتساوي لصاحبها. الفائز ياخذ رقمه × (1 + عدد الدبلات)، وباقي السلسلة صفر."}}, {"@type": "Question", "name": "كم الهدف؟", "acceptedAnswer": {"@type": "Answer", "text": "500 نقطة، وتقدر تغيّره. وأقل من 30 في الجولة يحسب صفر."}}, {"@type": "Question", "name": "كم لاعب أقدر أضيف؟", "acceptedAnswer": {"@type": "Answer", "text": "من 2 إلى 12 لاعب، وتقدر تضيف لاعب أثناء اللعب ويبدأ من صفر."}}]}]</script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "حاسبة تكلير", "url": "https://www.diviso.app/tickler-calculator", "applicationCategory": "GameApplication", "operatingSystem": "Any (web browser)", "inLanguage": "ar", "isAccessibleForFree": true, "publisher": {"@type": "Organization", "name": "Diviso", "url": "https://www.diviso.app/"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "هل حاسبة التكلير مجانية؟", "acceptedAnswer": {"@type": "Answer", "text": "إيه، مجانية بالكامل وتشتغل من المتصفح بدون تسجيل."}}, {"@type": "Question", "name": "كيف تحسب التكلير الغلط؟", "acceptedAnswer": {"@type": "Answer", "text": "التكلير لازم يكون 43 أو أكثر. لو أقل، اللي قاله ياخذ صفر، واللي دبّل عليه ياخذ رقمه العادي، والباقين أرقامهم."}}, {"@type": "Question", "name": "كيف يشتغل الدبل؟", "acceptedAnswer": {"@type": "Answer", "text": "كل لاعب يدبّل لازم رقمه يكون أعلى من صاحب أعلى رقم لحد الحين، والتساوي لصاحبها. الفائز ياخذ رقمه × (1 + عدد الدبلات)، وباقي السلسلة صفر."}}, {"@type": "Question", "name": "كم الهدف؟", "acceptedAnswer": {"@type": "Answer", "text": "500 نقطة، وتقدر تغيّره. وأقل من 30 في الجولة يحسب صفر."}}, {"@type": "Question", "name": "كم لاعب أقدر أضيف؟", "acceptedAnswer": {"@type": "Answer", "text": "من 2 إلى 12 لاعب، وتقدر تضيف لاعب أثناء اللعب ويبدأ من صفر."}}]}]</script>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;500;600;700&display=swap">
@@ -156,6 +156,52 @@ footer a{color:var(--muted)}
     </div>
     <div id="resolve" class="result" aria-live="polite"></div>
     <div class="row"><button class="primary" id="saveRound">أضف الصف للجدول</button><span class="spacer"></span><button id="undo">احذف آخر صف</button></div>
+  </section>
+
+  <section class="card" id="rules" aria-labelledby="rulesH">
+    <h2 id="rulesH">قوانين اللعب</h2>
+    <p class="muted" style="margin:0;line-height:1.8">التكلير ما له لائحة رسمية. هذي «لائحة التكلير، قوانين ديفيزو»، وهي اللي تحسب عليها الحاسبة. الشلة تقدر تغيّر الهدف بس.</p>
+    <h3>اللاعبين والهدف</h3>
+    <ul style="margin:0;padding-inline-start:20px;line-height:1.9">
+      <li>من 2 إلى 12 لاعب، كل واحد يلعب لنفسه. واللي ينضاف أثناء اللعب يبدأ من صفر.</li>
+      <li>الهدف 500 نقطة، وتقدرون تغيّرونه (أقل شي 100).</li>
+      <li>أول واحد يوصل الهدف أو يتعداه يفوز. لو وصله أكثر من واحد في نفس الجولة، يفوز صاحب المجموع الأعلى. ولو تعادلوا، تنلعب جولة فاصلة.</li>
+    </ul>
+    <h3>نهاية الجولة والتكلير</h3>
+    <ul style="margin:0;padding-inline-start:20px;line-height:1.9">
+      <li>الجولة ما تخلص إلا لما أحد يقول «تكلير».</li>
+      <li>رقم كل لاعب من 30 إلى 52، واللي رقمه أقل من 30 ياخذ صفر.</li>
+      <li>التكلير الصحيح 43 أو أكثر.</li>
+      <li>التكلير الغلط (أقل من 43): اللي قاله ياخذ صفر، وكل واحد دبّل عليه ياخذ رقمه العادي، والباقين أرقامهم.</li>
+    </ul>
+    <h3>الدبل</h3>
+    <ul style="margin:0;padding-inline-start:20px;line-height:1.9">
+      <li>أي لاعب يقدر يدبّل على اللي قال تكلير، ويقدر لاعب ثاني يدبّل بعده.</li>
+      <li>اللي يدبّل ينقارن رقمه بصاحب أعلى رقم لحد الحين. لازم يكون أعلى عشان تصير له، والتساوي لصاحبها.</li>
+      <li>الفائز ياخذ رقمه × المضاعف: دبل واحد ×2، ودبلين ×3، وهكذا. وباقي اللي في السلسلة ياخذون صفر.</li>
+      <li>اللي ما دخلوا الدبل، كل واحد ياخذ رقمه.</li>
+    </ul>
+    <div class="sheet-wrap"><table>
+      <thead><tr><th>مثال</th><th>النتيجة</th></tr></thead>
+      <tbody>
+        <tr><td>أحمد قال تكلير بـ50، وخالد دبّل بـ48</td><td>أحمد 100، وخالد صفر</td></tr>
+        <tr><td>أحمد 45، وخالد دبّل بـ47، وسعد دبّل بـ51</td><td>سعد 153، وأحمد وخالد صفر</td></tr>
+        <tr><td>أحمد 47، وخالد دبّل بـ47</td><td>أحمد 94، وخالد صفر</td></tr>
+        <tr><td>أحمد قال تكلير بـ40، وخالد دبّل بـ48</td><td>تكلير غلط: أحمد صفر، وخالد 48</td></tr>
+      </tbody></table></div>
+    <p class="muted" style="margin:0;line-height:1.8">القوانين تختلف بين الشلل. هذا النظام اللي تحسب عليه ديفيزو.</p>
+    <details lang="en" dir="ltr" style="text-align:left">
+      <summary style="cursor:pointer;font-weight:600">Game rules (English)</summary>
+      <p style="margin:6px 0 0;line-height:1.7">Takleer has no official rulebook. These are Diviso's house rules, and the calculator follows them. A group can change the target only.</p>
+      <ul style="margin:6px 0 0;padding-inline-start:20px;line-height:1.7">
+        <li>2 to 12 players, each playing for themself. A player added mid-game starts from zero.</li>
+        <li>The target is 500 points and can be changed (100 at least). The first to reach or pass it wins; if several do in the same round, the higher total wins, and a tie goes to a tie-break round.</li>
+        <li>A round only ends when someone calls «Takleer». Each player's number is between 30 and 52; under 30 scores zero.</li>
+        <li>A valid call is 43 or more. On a wrong call (under 43) the caller scores zero, everyone who doubled scores their own number, and the rest score theirs.</li>
+        <li>Any player can double the caller, and another can double after them. A doubler must be higher than the highest number so far to take it; a tie stays with the holder.</li>
+        <li>The winner scores their number × the multiplier (one double ×2, two doubles ×3, and so on). Everyone else in the chain scores zero; players outside the double score their own number.</li>
+      </ul>
+    </details>
   </section>
 
   <section class="card cta" aria-labelledby="ctaH">

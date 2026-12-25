@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import { blogArticles, type BlogArticle } from "@/content/blog/articles";
 import { BlogCard } from "./BlogCard";
 import { ArrowLeft, ArrowRight } from "lucide-react";
+import { guidesForArticle } from "@/content/seo-pages/guideLinks";
 
 // Map article categories/keywords to relevant use case pages
 const useCaseLinks = [
@@ -30,6 +31,8 @@ export const RelatedArticles = ({ currentSlug, category }: RelatedArticlesProps)
     const allKeywords = [...currentArticle.keywords, ...currentArticle.keywordsEn, currentArticle.title, currentArticle.titleEn].join(" ").toLowerCase();
     return uc.keywords.some((kw) => allKeywords.includes(kw.toLowerCase()));
   }).slice(0, 2);
+
+  const relatedGuides = currentArticle ? guidesForArticle(currentArticle) : [];
 
   // Related blog articles
   const relatedArticles = blogArticles
@@ -65,6 +68,30 @@ export const RelatedArticles = ({ currentSlug, category }: RelatedArticlesProps)
                 <Arrow className="h-3.5 w-3.5" />
               </Link>
             ))}
+          </div>
+        </div>
+      )}
+
+      {/* Related guides (SEO landing pages) */}
+      {relatedGuides.length > 0 && (
+        <div>
+          <h3 className="text-lg font-semibold mb-3 text-muted-foreground">
+            {isRTL ? "أدلة ذات صلة" : "Related Guides"}
+          </h3>
+          <div className="flex flex-wrap gap-3">
+            {relatedGuides.map((guide) => {
+              const link = isRTL ? guide.ar : guide.en;
+              return (
+                <Link
+                  key={link.href}
+                  to={link.href}
+                  className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-primary/10 text-primary hover:bg-primary/20 transition-colors text-sm font-medium"
+                >
+                  {link.label}
+                  <Arrow className="h-3.5 w-3.5" />
+                </Link>
+              );
+            })}
           </div>
         </div>
       )}

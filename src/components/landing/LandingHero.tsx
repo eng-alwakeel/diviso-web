@@ -47,12 +47,6 @@ const LandingHero: React.FC<LandingHeroProps> = ({ title, ctaText, isRTL }) => {
       >
         {ctaText}
       </Button>
-
-      {/* Social Proof */}
-      <p className="text-sm text-muted-foreground flex items-center gap-2">
-        <span className="inline-block w-2 h-2 bg-primary rounded-full animate-pulse"></span>
-        {isRTL ? '+10,000 مستخدم يثقون في Diviso' : '+10,000 users trust Diviso'}
-      </p>
     </section>
   );
 };

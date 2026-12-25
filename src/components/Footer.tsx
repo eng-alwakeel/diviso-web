@@ -13,6 +13,7 @@ import {
 import { useTranslation } from "react-i18next";
 import { BrandedDiviso } from "@/components/ui/branded-diviso";
 import { StoreBadges, webStoreLinks } from "@/components/StoreBadges";
+import { guides } from "@/content/seo-pages/guideLinks";
 
 const TikTokIcon = ({ className }: { className?: string }) => (
   <svg className={className} viewBox="0 0 24 24" fill="currentColor">
@@ -23,13 +24,14 @@ const TikTokIcon = ({ className }: { className?: string }) => (
 const appLogo = "/lovable-uploads/e7669fe3-f50f-4cdc-95ba-1e72e597c9c2.png";
 
 export const Footer = () => {
-  const { t } = useTranslation('landing');
+  const { t, i18n } = useTranslation('landing');
+  const lang = i18n.language === 'en' ? 'en' : 'ar';
 
   return (
     <footer className="bg-gradient-to-b from-muted/50 to-muted">
       <div className="container mx-auto px-4 py-10">
 
-        <div className="grid lg:grid-cols-3 gap-8">
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
           {/* Brand */}
           <div className="space-y-4">
             <div className="flex flex-col gap-2">
@@ -78,6 +80,18 @@ export const Footer = () => {
               <Link to="/delete-account" className="block hover:text-foreground transition-colors text-sm">
                 {t('footer.deleteAccount')}
               </Link>
+            </div>
+          </div>
+
+          {/* Guides: crawlable links to the SEO landing pages */}
+          <div>
+            <h4 className="font-semibold mb-4">{t('footer.guides')}</h4>
+            <div className="space-y-3 text-muted-foreground">
+              {guides.map((guide) => (
+                <Link key={guide[lang].href} to={guide[lang].href} className="block hover:text-foreground transition-colors text-sm">
+                  {guide[lang].label}
+                </Link>
+              ))}
             </div>
           </div>
 

@@ -3,6 +3,7 @@ import { ChevronDown } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import { useEffect, useState } from "react";
 import { useGoogleAnalytics } from "@/hooks/useGoogleAnalytics";
+import { homeHeadline } from "@/content/home/homeContent";
 
 export const HeroSection = () => {
   const { t, i18n } = useTranslation('landing');
@@ -27,7 +28,7 @@ export const HeroSection = () => {
           {/* Main Title */}
           <h1 className="text-3xl md:text-5xl lg:text-6xl xl:text-7xl font-bold text-white leading-tight mb-6">
             {isRTL 
-              ? 'قسّم المصاريف بينكم بسهولة وبدون إحراج'
+              ? homeHeadline.ar
               : <>Split expenses easily with <span className="text-primary">Diviso</span> — no awkwardness</>
             }
           </h1>

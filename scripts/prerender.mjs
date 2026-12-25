@@ -11,8 +11,15 @@
 // React then mounts with createRoot() and replaces #root as before, so users
 // see exactly the same app. Vercel serves these files before the SPA rewrite.
 //
+// The homepage gets the same treatment (Arabic first, then a short English
+// part). Because every route without a file of its own used to be served from
+// dist/index.html, the untouched shell is also written to dist/app.html and the
+// SPA rewrite in vercel.json points there, so /pricing or /faq never carry the
+// homepage text.
+//
 // It also generates /rss.xml (Arabic), /rss-en.xml (English) and adds any
-// missing blog / landing URLs to /sitemap.xml.
+// missing blog / landing URLs to /sitemap.xml. Every sitemap URL is written on
+// https://www.diviso.app, once.
 
 import { build } from "esbuild";
 import { mkdirSync, readFileSync, writeFileSync, existsSync, rmSync } from "node:fs";
@@ -151,8 +158,70 @@ if (!template.includes('<div id="root"></div>')) throw new Error("dist/index.htm
 
 const { blogArticles } = await loadModule("src/content/blog/articles.ts");
 const { seoLandingPages } = await loadModule("src/content/seo-pages/seoLandingPagesData.ts");
+const { guides, guidesForArticle } = await loadModule("src/content/seo-pages/guideLinks.ts");
+const { homeHeadline, homeFaq } = await loadModule("src/content/home/homeContent.ts");
+const landingText = (lang) => JSON.parse(readFileSync(join(ROOT, `src/i18n/locales/${lang}/landing.json`), "utf8"));
+
+const landingByRoute = new Map(seoLandingPages.map((p) => [p.route, p]));
+const articleBySlug = new Map(blogArticles.map((a) => [a.slug, a]));
+for (const g of guides) {
+  for (const { href } of [g.ar, g.en]) {
+    if (!landingByRoute.has(href)) throw new Error(`guideLinks.ts: ${href} is not a landing page route`);
+  }
+}
+const li = (href, label) => `<li><a href="${esc(href)}">${esc(label)}</a></li>`;
+const guideList = (lang, list = guides) => `<ul>${list.map((g) => li(g[lang].href, g[lang].label)).join("")}</ul>`;
+
+// SPA shell for every route that has no file of its own (see vercel.json).
+writeFileSync(join(DIST, "app.html"), template);
 
 const org = { "@type": "Organization", name: "Diviso", url: SITE, logo: { "@type": "ImageObject", url: `${SITE}/favicon.png` } };
+
+// Homepage: the same words the React page shows, readable without JavaScript.
+{
+  const FEATURES = ["groups", "smartSplit", "ai", "receiptScan", "reports", "chat", "referral", "security"];
+  const ar = landingText("ar");
+  const en = landingText("en");
+  const steps = (t) =>
+    `<ol>${["step1", "step2", "step3"]
+      .map((k) => t.animatedHowItWorks[k])
+      .map((s) => `<li><strong>${esc(s.title)}</strong>: ${esc(s.description)}</li>`)
+      .join("")}</ol>`;
+  const features = (t) =>
+    `<ul>${FEATURES.map((k) => t.features[k])
+      .map((f) => `<li><strong>${esc(f.title)}</strong>: ${esc(f.description)}</li>`)
+      .join("")}</ul>`;
+  const pages = (t) =>
+    `<ul>${[
+      ["/how-it-works", t.header.howItWorks],
+      ["/pricing", t.header.pricing],
+      ["/faq", t.header.faq],
+      ["/blog", t.header.blog],
+    ]
+      .map(([href, label]) => li(href, label))
+      .join("")}</ul>`;
+  const store = smartLink("web_home", "web", "home");
+  const body = `<div dir="rtl" lang="ar" data-prerender="home" style="max-width:720px;margin:0 auto;padding:24px;line-height:1.8">${nav(true)}<main>
+<h1>${esc(homeHeadline.ar)}</h1>
+<p>${Object.values(ar.hero.useCases).map(esc).join("، ")}</p>
+<p>${esc(ar.hero.valueDesc)}</p>
+<p><strong><a href="${store}">${esc(ar.hero.startFree)}</a></strong></p>
+<section><h2>${esc(ar.animatedHowItWorks.title)}</h2>${steps(ar)}</section>
+<section><h2>${esc(`${ar.features.title} ${ar.features.titleHighlight}`)}</h2>${features(ar)}</section>
+<section><h2>${esc(ar.header.faq)}</h2>${homeFaq.map((f) => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join("")}</section>
+<nav><h2>${esc(ar.footer.guides)}</h2>${guideList("ar")}${pages(ar)}</nav>
+<section lang="en" dir="ltr"><h2>${esc(homeHeadline.en)}</h2>
+<p>${esc(en.hero.valueDesc)}</p>${steps(en)}
+<p><strong><a href="${store}">${esc(en.hero.startFree)}</a></strong></p>
+<h3>${esc(en.footer.guides)}</h3>${guideList("en")}</section></main></div>`;
+  let html = template
+    .replace(/<html[^>]*>/i, '<html lang="ar" dir="rtl">')
+    .replace(/\s*<noscript>\s*<div style="text-align:center[\s\S]*?<\/noscript>/, "")
+    .replace('<div id="root"></div>', () => `<div id="root">${body}</div>`);
+  if (!html.includes('data-prerender="home"')) throw new Error("#root injection failed for the homepage");
+  if (/undefined/.test(body)) throw new Error("homepage text is missing a landing.json key");
+  writeFileSync(join(DIST, "index.html"), html);
+}
 
 // Blog articles
 for (const a of blogArticles) {
@@ -170,6 +239,7 @@ ${formatContent(a.content)}
 <article lang="en" dir="ltr"><h2>${esc(a.titleEn)}</h2>
 ${formatContent(a.contentEn)}
 <p><strong><a href="${smartLink(token, "blog", "article")}">Get the Diviso app</a></strong></p></article>
+<nav><h2>أدلة ذات صلة</h2>${guideList("ar", guidesForArticle(a))}<div lang="en" dir="ltr">${guideList("en", guidesForArticle(a))}</div></nav>
 ${related ? `<nav><h2>مقالات ذات صلة</h2><ul>${related}</ul></nav>` : ""}</main></div>`;
   writeRoute(
     `/blog/${a.slug}`,
@@ -261,12 +331,22 @@ for (const p of seoLandingPages) {
   const isAr = lang === "ar";
   const url = `${SITE}${p.route}`;
   const faqs = (p.faqs || []).map((f) => `<h3>${esc(f.question)}</h3><p>${esc(f.answer)}</p>`).join("");
+  // Same related links as the React page, so crawlers can move between them.
+  const relatedLinks = [
+    ...(landingByRoute.has(p.hreflangPair) ? [li(p.hreflangPair, landingByRoute.get(p.hreflangPair).h1)] : []),
+    ...(p.relatedPages || []).filter((r) => r.href !== p.hreflangPair).map((r) => li(r.href, r.label)),
+    ...(p.relatedBlogSlugs || [])
+      .map((s) => articleBySlug.get(s))
+      .filter(Boolean)
+      .map((a) => li(`/blog/${a.slug}`, isAr ? a.title : a.titleEn)),
+  ].join("");
   const body = `<div dir="${dir}" lang="${lang}" data-prerender="landing">${nav(isAr)}<main><h1>${esc(p.h1)}</h1>
 <p>${esc(p.heroSubtitle)}</p>${(p.bodyContent || []).map((t) => `<p>${esc(t)}</p>`).join("")}
 ${(p.features || []).length ? `<ul>${p.features.map((f) => `<li><strong>${esc(f.title)}</strong> — ${esc(f.description)}</li>`).join("")}</ul>` : ""}
 ${(p.useCases || []).length ? `<ul>${p.useCases.map((u) => `<li><strong>${esc(u.title)}</strong> — ${esc(u.description)}</li>`).join("")}</ul>` : ""}
 ${faqs ? `<section><h2>FAQ</h2>${faqs}</section>` : ""}
-<p><strong><a href="${smartLink(`web_${p.slug}`, "web", "landing")}">${esc(p.ctaText)}</a></strong></p></main></div>`;
+<p><strong><a href="${smartLink(`web_${p.slug}`, "web", "landing")}">${esc(p.ctaText)}</a></strong></p>
+${relatedLinks ? `<nav><h2>${isAr ? "صفحات ذات صلة" : "Related pages"}</h2><ul>${relatedLinks}</ul></nav>` : ""}</main></div>`;
   const jsonLd = (p.faqs || []).length
     ? [
         {
@@ -320,10 +400,20 @@ ${items}
 writeFileSync(join(DIST, "rss.xml"), rss("ar"));
 writeFileSync(join(DIST, "rss-en.xml"), rss("en"));
 
-// Sitemap: add any blog / landing URL that is missing (the static file stays the base).
+// Sitemap: the static file holds the hand-kept pages; add every blog / landing
+// URL. Anything on the bare domain is moved to www first (it only redirects),
+// and a URL listed twice is kept once, so an old-style entry can't come back.
 {
   const path = join(DIST, "sitemap.xml");
-  let xml = readFileSync(path, "utf8");
+  const seen = new Set();
+  let xml = readFileSync(path, "utf8")
+    .replace(/https?:\/\/diviso\.app(?=[/<"])/g, SITE)
+    .replace(/[ \t]*<url>[\s\S]*?<\/url>\n?/g, (block) => {
+      const key = decodeURI(/<loc>\s*(.*?)\s*<\/loc>/.exec(block)[1]);
+      if (seen.has(key)) return "";
+      seen.add(key);
+      return block;
+    });
   const add = [];
   const want = [
     { loc: `${SITE}/blog`, lastmod: blogArticles[0]?.publishDate, freq: "daily", pri: "0.8" },
@@ -331,14 +421,18 @@ writeFileSync(join(DIST, "rss-en.xml"), rss("en"));
     ...seoLandingPages.map((p) => ({ loc: `${SITE}${p.route}`, lastmod: null, freq: "monthly", pri: "0.8" })),
   ];
   for (const u of want) {
-    if (xml.includes(`<loc>${u.loc}</loc>`)) continue;
+    if (seen.has(u.loc)) continue;
+    seen.add(u.loc);
     add.push(
-      `  <url>\n    <loc>${u.loc}</loc>\n${u.lastmod ? `    <lastmod>${u.lastmod}</lastmod>\n` : ""}    <changefreq>${u.freq}</changefreq>\n    <priority>${u.pri}</priority>\n  </url>`,
+      `  <url>\n    <loc>${encodeURI(u.loc)}</loc>\n${u.lastmod ? `    <lastmod>${u.lastmod}</lastmod>\n` : ""}    <changefreq>${u.freq}</changefreq>\n    <priority>${u.pri}</priority>\n  </url>`,
     );
   }
   if (add.length) xml = xml.replace("</urlset>", `${add.join("\n")}\n</urlset>`);
+  const locs = [...xml.matchAll(/<loc>(.*?)<\/loc>/g)].map((m) => m[1]);
+  const offHost = locs.filter((l) => !l.startsWith(`${SITE}/`));
+  if (offHost.length) throw new Error(`sitemap: not on ${SITE}: ${offHost.join(", ")}`);
   writeFileSync(path, xml);
-  console.log(`[prerender] sitemap: +${add.length} urls`);
+  console.log(`[prerender] sitemap: ${locs.length} urls (+${add.length} generated)`);
 }
 
 if (existsSync(TMP)) rmSync(TMP, { recursive: true, force: true });

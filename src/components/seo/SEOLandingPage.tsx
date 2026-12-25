@@ -1,7 +1,8 @@
 import React, { useState, useEffect } from 'react';
-import { useNavigate, Link } from 'react-router-dom';
+import { useLocation, useNavigate, Link } from 'react-router-dom';
 import { Button } from '@/components/ui/button';
 import { BRAND_CONFIG } from '@/lib/brandConfig';
+import { campaignToken } from '@/lib/appStoreLinks';
 import SEO from '@/components/SEO';
 import { SEOLandingPageData } from '@/content/seo-pages/seoLandingPagesData';
 import { ChevronDown } from 'lucide-react';
@@ -95,10 +96,6 @@ const SEOLandingPage: React.FC<Props> = ({ data }) => {
           >
             {data.ctaText}
           </Button>
-          <p className="text-sm text-muted-foreground mt-4 flex items-center justify-center gap-2">
-            <span className="inline-block w-2 h-2 bg-primary rounded-full animate-pulse" />
-            {isArabic ? '+١٠,٠٠٠ مستخدم يثقون بـ Diviso' : '+10,000 users trust Diviso'}
-          </p>
         </div>
       </section>
 

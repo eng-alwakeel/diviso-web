@@ -222,7 +222,7 @@ An energy bill between flatmates in the UK when one works from home needs a two-
 - الشخص ب = 35% + 3.33% = 38.33 من 110 ≈ **34.8%**
 - الشخص ج = 20% + 3.33% = 23.33 من 110 ≈ **21.2%**
 
-لو قُسّمت الفاتورة بالتساوي على الثلاثة بدل هذا الحساب، كل شخص يدفع 36.7% من الإجمالي — أي أن الشخص ج كان سيدفع 36.7% بدلاً من نصيبه الفعلي 21.2%، زيادة تقارب 73% عن نصيبه الحقيقي، بينما الشخص أ كان سيدفع 36.7% فقط بدلاً من 43.9% المستحقة عليه فعلياً. هذا الفرق هو بالضبط ما تصححه القسمة حسب ما طلب كل واحد.
+لو قُسّمت الفاتورة بالتساوي على الثلاثة بدل هذا الحساب، كل شخص يدفع 33.3% من الإجمالي — أي أن الشخص ج كان سيدفع 33.3% بدلاً من نصيبه الفعلي 21.2%، زيادة تقارب 57% عن نصيبه الحقيقي، بينما الشخص أ كان سيدفع 33.3% فقط بدلاً من 43.9% المستحقة عليه فعلياً. هذا الفرق هو بالضبط ما تصححه القسمة حسب ما طلب كل واحد.
 
 ## ماذا عن الأصناف المشتركة التي يستخدمها الجميع؟
 
@@ -296,7 +296,7 @@ On top of that, a **flat delivery and service fee** for the whole order equal to
 - Person B = 35% + 3.33% = 38.33 of 110 ≈ **34.8%**
 - Person C = 20% + 3.33% = 23.33 of 110 ≈ **21.2%**
 
-If the bill were instead split equally among the three, each person would pay 36.7% of the total — meaning Person C would have paid 36.7% instead of their actual 21.2% share, about 73% more than their real amount, while Person A would have paid only 36.7% instead of the 43.9% they actually owe. That gap is exactly what splitting by what each person ordered corrects.
+If the bill were instead split equally among the three, each person would pay 33.3% of the total — meaning Person C would have paid 33.3% instead of their actual 21.2% share, about 57% more than their real amount, while Person A would have paid only 33.3% instead of the 43.9% they actually owe. That gap is exactly what splitting by what each person ordered corrects.
 
 ## What About Shared Items Everyone Uses?
 

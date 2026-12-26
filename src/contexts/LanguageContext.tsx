@@ -1,5 +1,8 @@
 import React, { createContext, useContext, useEffect, useState } from 'react';
-import { useTranslation } from 'react-i18next';
+// The shared instance, not the one from useTranslation(): that hook returns a new
+// wrapper after every language change, which re-ran the mount effect below and
+// put back the previously saved language.
+import i18n from '@/i18n';
 import { supabase } from '@/integrations/supabase/client';
 import { toast } from 'sonner';
 
@@ -25,7 +28,6 @@ interface LanguageProviderProps {
 }
 
 export const LanguageProvider: React.FC<LanguageProviderProps> = ({ children }) => {
-  const { i18n, t } = useTranslation();
   const [currentLanguage, setCurrentLanguage] = useState(i18n.language || 'ar');
   const [isChanging, setIsChanging] = useState(false);
 
@@ -63,7 +65,7 @@ export const LanguageProvider: React.FC<LanguageProviderProps> = ({ children }) 
     // Defer DB sync to not block initial render
     const timeoutId = setTimeout(syncLanguageFromDB, 1000);
     return () => clearTimeout(timeoutId);
-  }, [i18n]);
+  }, []);
 
   // Update state when i18n language changes
   useEffect(() => {
@@ -75,7 +77,7 @@ export const LanguageProvider: React.FC<LanguageProviderProps> = ({ children }) 
     return () => {
       i18n.off('languageChanged', handleLanguageChange);
     };
-  }, [i18n]);
+  }, []);
 
   const changeLanguage = async (lang: string) => {
     const previousLanguage = currentLanguage;

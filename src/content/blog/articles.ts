@@ -9479,7 +9479,7 @@ Shared grocery shopping doesn't need to be complicated if you separate shared it
 
 **التحقق**: 450 + 270 + 180 = 900 ريال، مطابق تماماً للتكلفة الإجمالية.
 
-قارن هذا بالتقسيم المتساوي (300 ريال لكل واحد)، الذي كان سيجعل خالد يدفع أكثر من ضعف نصيبه العادل بينما يوفّر أحمد جزءاً كبيراً من تكلفته الفعلية.
+قارن هذا بالتقسيم المتساوي (300 ريال لكل واحد)، الذي كان سيجعل خالد يدفع حوالي 67% أكثر من نصيبه العادل بينما يوفّر أحمد جزءاً كبيراً من تكلفته الفعلية.
 
 ## ماذا عن الأثاث المشترك (كنب الصالة، أدوات المطبخ)؟
 
@@ -9575,7 +9575,7 @@ Moving costs aren't like a regular expense that everyone benefits from equally:
 
 **Check**: 450 + 270 + 180 = 900 SAR, matching the total cost exactly.
 
-Compare this to an equal split (300 SAR each), which would have made Khaled pay more than double his fair share while Ahmed saved a big chunk of his actual cost.
+Compare this to an equal split (300 SAR each), which would have made Khaled pay about 67% more than his fair share while Ahmed saved a big chunk of his actual cost.
 
 ## What About Shared Furniture (Living Room Sofa, Kitchen Items)?
 
@@ -10312,7 +10312,7 @@ Splitting the cost of the Eid al-Adha sacrifice among family becomes much easier
 - نصيب الساكن أ = (14 ÷ 20) × 100 = **70%** من الفاتورة
 - نصيب الساكن ب = (6 ÷ 20) × 100 = **30%** من الفاتورة
 
-بهذه الطريقة يدفع الساكن أ 70% والساكن ب 30%، بدل 50% لكل واحد في التقسيم المتساوي الذي كان سيجعل الساكن ب يدفع أكثر من ضعف نصيبه الفعلي.
+بهذه الطريقة يدفع الساكن أ 70% والساكن ب 30%، بدل 50% لكل واحد في التقسيم المتساوي الذي كان سيجعل الساكن ب يدفع حوالي 67% أكثر من نصيبه الفعلي.
 
 ## ماذا عن فاتورة الماء؟
 
@@ -10460,7 +10460,7 @@ Two housemates share one electricity bill. Housemate A works from home, so their
 - Housemate A's share = (14 ÷ 20) × 100 = **70%** of the bill
 - Housemate B's share = (6 ÷ 20) × 100 = **30%** of the bill
 
-This way, Housemate A pays 70% and Housemate B pays 30%, instead of 50% each under an equal split — which would have made Housemate B pay more than double their actual share.
+This way, Housemate A pays 70% and Housemate B pays 30%, instead of 50% each under an equal split — which would have made Housemate B pay about 67% more than their actual share.
 
 ## What About the Water Bill?
 

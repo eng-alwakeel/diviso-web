@@ -7566,6 +7566,22 @@ Splitting parents' expenses between siblings doesn't have to be a source of fami
 
 نفس النسبة تُطبق على تكلفة تغيير الزيت أو أي صيانة دورية مرتبطة بعدد الكيلومترات.
 
+## تقاسم السيارة بين صديقين: كم يدفع كل واحد في الشهر؟
+
+بدمج النسبتين السابقتين (الملكية 60%/40%، والاستخدام 65%/35%) في شهر واحد، يتضح كم يدفع كل شريك فعلياً من إجمالي مصاريف الشهر:
+
+- **التكاليف الثابتة** (تأمين، استمارة، قسط تمويل) تمثّل 70% من إجمالي مصاريف الشهر، وتُقسّم حسب نسبة الملكية 60%/40% → سامي 42%، فهد 28%
+- **الوقود والصيانة الدورية** تمثّل 30% من إجمالي مصاريف الشهر، وتُقسّم حسب نسبة الاستخدام 65%/35% → سامي 19.5%، فهد 10.5%
+
+**نصيب كل شريك من إجمالي الشهر**:
+- سامي = 42% + 19.5% = **61.5%**
+- فهد = 28% + 10.5% = **38.5%**
+(المجموع = 100%)
+
+لو قُسّمت مصاريف الشهر بالتساوي بدل هذا الحساب، كل شريك يدفع 50% — أي أن فهد كان سيدفع 50% بدلاً من نصيبه الفعلي 38.5%، زيادة تقارب 30% عن نصيبه الحقيقي.
+
+التكاليف الثابتة والمتغيرة مصروفان منفصلان، كل منهما له طريقة تقسيمه الخاصة (الملكية للثابتة، الاستخدام للمتغيرة)، ثم تُجمع الحصتان لحساب نصيب كل شريك الكامل من الشهر.
+
 ## ماذا عن الصيانة الطارئة أو الحوادث؟
 
 - **صيانة طارئة غير ناتجة عن خطأ أحد الطرفين** (عطل مفاجئ، قطعة تالفة): تُقسم حسب نسبة الملكية، لأنها تخص الأصل نفسه لا الاستخدام
@@ -7599,6 +7615,9 @@ Splitting parents' expenses between siblings doesn't have to be a source of fami
 
 ### من يتحمل تكلفة حادث بسبب أحد الشريكين؟
 الشخص المسؤول عن الحادث أو المخالفة المرورية يتحمّل تكلفتها وحده، ولا تُقسم بين الطرفين، بعكس الصيانة الطارئة غير الناتجة عن خطأ أحد.
+
+### كيف نتقاسم مصاريف السيارة؟
+التكاليف الثابتة (تأمين، استمارة، قسط تمويل) تُقسّم حسب نسبة الملكية، والوقود والصيانة الدورية تُقسّم حسب نسبة الاستخدام الفعلي بالكيلومترات، ثم تُجمع الحصتان لحساب نصيب كل شريك الكامل من مصاريف الشهر.
 
 ## الخلاصة
 
@@ -7668,6 +7687,22 @@ If this month's fuel bill was 400 SAR:
 
 The same percentage applies to an oil change or any routine maintenance tied to mileage.
 
+## Car Sharing Between Two Friends: What Does Each Pay Per Month?
+
+Combining the two ratios above (60%/40% ownership, 65%/35% usage) into a single month shows what each partner actually pays of the month's total expenses:
+
+- **Fixed costs** (insurance, registration, loan installment) make up 70% of the month's total expenses, split by the 60%/40% ownership ratio → Sami 42%, Fahad 28%
+- **Fuel and routine maintenance** make up 30% of the month's total expenses, split by the 65%/35% usage ratio → Sami 19.5%, Fahad 10.5%
+
+**Each partner's share of the month's total**:
+- Sami = 42% + 19.5% = **61.5%**
+- Fahad = 28% + 10.5% = **38.5%**
+(Total = 100%)
+
+If the month's expenses were split equally instead, each partner would pay 50% — meaning Fahad would pay 50% instead of his actual 38.5% share, about 30% more than his real amount.
+
+Fixed and variable costs are two separate expenses, each with its own split method (ownership for fixed, usage for variable), and the two shares are then combined to calculate each partner's full share of the month.
+
 ## What About Emergency Repairs or Accidents?
 
 - **Emergency repairs not caused by either partner's fault** (a sudden breakdown, a worn part): split by ownership percentage, since they concern the asset itself, not usage
@@ -7701,6 +7736,9 @@ It's usually calculated from each person's contribution to the purchase price or
 
 ### Who pays for damage caused by one partner's accident?
 The person responsible for the accident or traffic violation covers that cost alone; it isn't split between partners, unlike emergency repairs that aren't anyone's fault.
+
+### How do we share car costs?
+Fixed costs (insurance, registration, loan installment) are split by ownership percentage, and fuel and routine maintenance are split by actual usage in kilometers driven; the two shares are then combined to calculate each partner's full share of the month's expenses.
 
 ## Conclusion
 

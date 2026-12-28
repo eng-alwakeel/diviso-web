@@ -9,6 +9,8 @@ export interface BlogArticle {
   category: 'guides' | 'tips' | 'news' | 'comparisons';
   readTime: number;
   publishDate: string;
+  /** Day the content last changed (YYYY-MM-DD). Set it on every content edit; feeds sitemap `<lastmod>` and JSON-LD `dateModified`. */
+  updatedDate?: string;
   ogImage?: string;
   content: string;
   contentEn: string;
@@ -194,6 +196,7 @@ An energy bill between flatmates in the UK when one works from home needs a two-
     category: "tips",
     readTime: 8,
     publishDate: "2026-12-17",
+    updatedDate: "2026-12-26",
     content: `
 ## الإجابة المختصرة
 
@@ -354,6 +357,7 @@ A shared household online grocery cart needs a more precise calculation than "ju
     category: "guides",
     readTime: 9,
     publishDate: "2026-12-08",
+    updatedDate: "2026-12-11",
     content: `
 ## الإجابة المختصرة
 
@@ -698,6 +702,7 @@ Choosing how to buy drinking water jugs in a shared house depends on how similar
     category: "tips",
     readTime: 8,
     publishDate: "2026-11-15",
+    updatedDate: "2026-12-22",
     content: `
 ## الإجابة المختصرة
 
@@ -1642,6 +1647,7 @@ Splitting rent in a shared house doesn't need one method that fits every situati
     category: "guides",
     readTime: 9,
     publishDate: "2026-10-25",
+    updatedDate: "2026-12-22",
     content: `
 ## الإجابة المختصرة
 
@@ -5224,6 +5230,7 @@ Trading pet-sitting between friends doesn't need to be complicated if you separa
     category: "guides",
     readTime: 6,
     publishDate: "2026-09-30",
+    updatedDate: "2026-12-03",
     content: `
 ## الإجابة المختصرة
 
@@ -7504,6 +7511,7 @@ Splitting parents' expenses between siblings doesn't have to be a source of fami
     category: "guides",
     readTime: 7,
     publishDate: "2026-09-19",
+    updatedDate: "2026-12-27",
     content: `
 ## الإجابة المختصرة
 
@@ -9478,6 +9486,7 @@ Shared grocery shopping doesn't need to be complicated if you separate shared it
     category: "tips",
     readTime: 6,
     publishDate: "2026-09-09",
+    updatedDate: "2026-12-27",
     content: `
 ## الإجابة المختصرة
 
@@ -10282,6 +10291,7 @@ Splitting the cost of the Eid al-Adha sacrifice among family becomes much easier
     category: "guides",
     readTime: 7,
     publishDate: "2026-09-05",
+    updatedDate: "2026-12-27",
     content: `
 ## الإجابة المختصرة
 
@@ -12788,6 +12798,7 @@ Successful shared housing needs good organization. With Diviso, you'll never wor
     category: "guides",
     readTime: 9,
     publishDate: "2026-01-01",
+    updatedDate: "2026-12-06",
     content: `
 ## مقدمة
 

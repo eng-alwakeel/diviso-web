@@ -12,6 +12,7 @@ More App Store installs from search and AI answer engines (Google, Bing/IndexNow
 
 ## 3. Format (the renderer only understands this)
 - `BlogArticle` object inserted at the TOP of `blogArticles` in `src/content/blog/articles.ts`. `category` ∈ guides | tips | news | comparisons. `publishDate` = today (`date +%Y-%m-%d`).
+- أي تعديل على محتوى مقال يحدّث `updatedDate`. (Any edit to a published article's content sets its `updatedDate` to today, right after `publishDate`; `publishDate` stays as is. The build uses it for sitemap `<lastmod>` and JSON-LD `dateModified`.)
 - Body: `## H2`, `### H3`, `**bold**`, `- bullet`, blank-line paragraphs. **No markdown tables.**
 - Arabic and English written natively (not literal translation), same structure, ~800–1400 words each.
 - Do NOT edit `public/sitemap.xml`, RSS or IndexNow: the build generates sitemap/RSS and `.github/workflows/indexnow.yml` pings IndexNow after deploy.

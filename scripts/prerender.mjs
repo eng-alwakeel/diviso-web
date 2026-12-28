@@ -53,6 +53,10 @@ async function loadModule(entry) {
 const esc = (s = "") =>
   String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
+// ORD-030: the day an article's content last changed — `updatedDate` when the
+// article has one, its `publishDate` otherwise. Feeds <lastmod> and dateModified.
+const lastModified = (a) => a.updatedDate || a.publishDate;
+
 // ORD-029: article bodies carry a few hand-written <a> links. esc() turns them
 // into visible "&lt;a href=…" text, so put back the ones we trust — and only
 // those. Runs on already-escaped text, after &quot; was turned back into ".
@@ -262,7 +266,7 @@ ${related ? `<nav><h2>مقالات ذات صلة</h2><ul>${related}</ul></nav>` 
           description: a.description,
           image: a.ogImage || `${SITE}/og-image.png`,
           datePublished: a.publishDate,
-          dateModified: a.publishDate,
+          dateModified: lastModified(a),
           inLanguage: ["ar", "en"],
           author: org,
           publisher: org,
@@ -417,7 +421,7 @@ writeFileSync(join(DIST, "rss-en.xml"), rss("en"));
   const add = [];
   const want = [
     { loc: `${SITE}/blog`, lastmod: blogArticles[0]?.publishDate, freq: "daily", pri: "0.8" },
-    ...blogArticles.map((a) => ({ loc: `${SITE}/blog/${a.slug}`, lastmod: a.publishDate, freq: "monthly", pri: "0.7" })),
+    ...blogArticles.map((a) => ({ loc: `${SITE}/blog/${a.slug}`, lastmod: lastModified(a), freq: "monthly", pri: "0.7" })),
     ...seoLandingPages.map((p) => ({ loc: `${SITE}${p.route}`, lastmod: null, freq: "monthly", pri: "0.8" })),
   ];
   for (const u of want) {

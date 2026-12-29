@@ -531,7 +531,7 @@ Booking group flights on one card needs a more precise calculation than "just di
     content: `
 ## الإجابة المختصرة
 
-أفضل طريقة لإدارة شراء قوارير الماء في السكن المشترك تعتمد على **مدى تقارب استهلاك الزملاء**: نظام **"الصندوق الشهري"** (مساهمة ثابتة شهرية تُستخدم عند الحاجة) يناسب المجموعات ذات الاستهلاك المتقارب أو غير المنتظم، بينما نظام **"الدور"** (كل شخص يشتري قارورة بالتناوب) يناسب فقط من يستهلكون كميات متقاربة تقريباً — وإلا يصبح غير عادل مع الوقت.
+طريقة إدارة شراء قوارير الماء في السكن المشترك تعتمد على **مدى تقارب استهلاك الزملاء**: نظام **"الصندوق الشهري"** (مساهمة ثابتة شهرية تُستخدم عند الحاجة) يناسب المجموعات ذات الاستهلاك المتقارب أو غير المنتظم، بينما نظام **"الدور"** (كل شخص يشتري قارورة بالتناوب) يناسب فقط من يستهلكون كميات متقاربة تقريباً — وإلا يصبح غير عادل مع الوقت.
 
 ## الطريقة الأولى: صندوق شهري ثابت
 
@@ -557,7 +557,7 @@ Booking group flights on one card needs a more precise calculation than "just di
 - الزميل ج: استهلك 20% لكن دفع 25% → **دفع أكثر مما استهلك بنسبة 5%**
 - الزميل د: استهلك 15% لكن دفع 25% → **دفع أكثر مما استهلك بنسبة 10%**
 
-هذا يوضح أن نظام الدور البسيط يصبح غير عادل بوضوح كلما اختلف الاستهلاك الفعلي بين الزملاء — الزميل د يدفع ضعف نصيبه الحقيقي تقريباً، بينما الزميل أ يستفيد أكثر مما يدفع.
+هذا يوضح أن نظام الدور البسيط يصبح غير عادل بوضوح كلما اختلف الاستهلاك الفعلي بين الزملاء — الزميل د يدفع 25% بدل نصيبه الحقيقي 15%، يعني أكثر من نصيبه بحوالي الثلثين، بينما الزميل أ يستفيد أكثر مما يدفع.
 
 ## متى تتسوّى الحسبة؟
 
@@ -596,7 +596,7 @@ Booking group flights on one card needs a more precise calculation than "just di
 لا، نظام الدور عادل فقط عندما يكون استهلاك جميع الزملاء متقارباً تقريباً. إذا اختلف الاستهلاك بوضوح، فالأعدل التحول لصندوق شهري يراعي نسبة استهلاك كل شخص الفعلية.
 
 ### كل كم مدة يجب مراجعة حسبة قوارير الماء؟
-الأفضل مراجعة شهرية ثابتة في موعد معروف، بالإضافة لمراجعة فورية عند أي تغيّر واضح في جدول أو استهلاك أحد الزملاء.
+راجعوا النسب شهرياً في موعد ثابت ومعروف، بالإضافة لمراجعة فورية عند أي تغيّر واضح في جدول أو استهلاك أحد الزملاء.
 
 ### ما الفرق بين نظام الصندوق ونظام الدور؟
 نظام الصندوق يعتمد على مساهمة ثابتة شهرية تُستخدم عند الحاجة من أي شخص متوفر، بينما نظام الدور يعتمد على شراء كل شخص قارورة على حسابه بالتناوب دون صندوق منفصل.
@@ -610,7 +610,7 @@ Booking group flights on one card needs a more precise calculation than "just di
     contentEn: `
 ## The Short Answer
 
-The best way to manage buying drinking water jugs in a shared house depends on **how similar roommates' actual consumption is**: a **"monthly fund" system** (a fixed monthly contribution used as needed) suits groups with similar or irregular consumption, while a **"taking turns" system** (each person buys a jug in rotation) only works fairly for roommates who drink roughly the same amount — otherwise it becomes unfair over time.
+How you manage buying drinking water jugs in a shared house depends on **how similar roommates' actual consumption is**: a **"monthly fund" system** (a fixed monthly contribution used as needed) suits groups with similar or irregular consumption, while a **"taking turns" system** (each person buys a jug in rotation) only works fairly for roommates who drink roughly the same amount — otherwise it becomes unfair over time.
 
 ## Method 1: A Fixed Monthly Fund
 
@@ -636,7 +636,7 @@ If they used a **rotation system** for a full month (each person buys in turn, m
 - Roommate C: consumed 20% but paid 25% → **paid 5% more than they consumed**
 - Roommate D: consumed 15% but paid 25% → **paid 10% more than they consumed**
 
-This shows that a simple rotation system becomes clearly unfair once actual consumption differs between roommates — Roommate D ends up paying nearly double their real share, while Roommate A benefits more than they pay for.
+This shows that a simple rotation system becomes clearly unfair once actual consumption differs between roommates — Roommate D ends up paying 25% instead of their real 15% share, about two-thirds more, while Roommate A benefits more than they pay for.
 
 ## When Should You Settle Up?
 

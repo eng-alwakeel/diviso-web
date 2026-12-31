@@ -51,6 +51,7 @@ export const blogArticles: BlogArticle[] = [
 **نصيب كل شخص الكامل** (الرسم الثابت + الاستهلاك):
 - أ = 10% + 52% = **62%**
 - ب = 10% + 28% = **38%**
+
 (المجموع = 100%)
 
 لو قُسّمت الفاتورة بالتساوي بينهما بدل هذا الحساب، كل واحد يدفع 50% من الإجمالي — أي أن ب كان سيدفع 50% بدلاً من نصيبه الفعلي 38%، زيادة تقارب 32% عن نصيبه الحقيقي، بينما أ كان سيدفع 50% فقط بدلاً من 62% المستحقة عليه فعلياً.
@@ -72,7 +73,7 @@ export const blogArticles: BlogArticle[] = [
 
 ## ماذا عن فصل الشتاء؟
 
-في أشهر الشتاء، يرتفع استهلاك التدفئة بشكل كبير لمن يبقى في المنزل خلال النهار مقارنة بمن يخرج للعمل، لذا الفرق بين نصيب الشخصين يتسع في الشتاء مقارنة بالصيف. الأفضل مراجعة النسبة المتفق عليها موسمياً بدل تثبيتها طوال السنة دون تغيير.
+في أشهر الشتاء، يرتفع استهلاك التدفئة بشكل كبير لمن يبقى في المنزل خلال النهار مقارنة بمن يخرج للعمل، لذا الفرق بين نصيب الشخصين يتسع في الشتاء مقارنة بالصيف. راجعوا النسبة المتفق عليها موسمياً بدل تثبيتها طوال السنة دون تغيير.
 
 ## أخطاء شائعة عند تقسيم فاتورة الطاقة بين شركاء السكن
 
@@ -129,6 +130,7 @@ Two flatmates share a flat (A works from home all week, B is out at work most da
 **Each person's full share** (standing charge plus usage):
 - A = 10% + 52% = **62%**
 - B = 10% + 28% = **38%**
+
 (Total = 100%)
 
 If the bill were split equally instead of this calculation, each person would pay 50% of the total — meaning B would pay 50% instead of their actual 38% share, about 32% more than their real amount, while A would pay only 50% instead of the 62% they actually owe.
@@ -1701,6 +1703,7 @@ Splitting rent in a shared house doesn't need one method that fits every situati
 - أ = 34% + 5% = **39%**
 - ب = 25.5% + 5% = **30.5%**
 - ج = 25.5% + 5% = **30.5%**
+
 (المجموع = 100%)
 
 **من دفع فعلياً هذا الشهر؟** أ دفع الإيجار كاملاً (85%)، ب دفع الإنترنت والتنظيف كاملاً (15%)، وج لم يدفع شيئاً مباشرة.
@@ -1809,6 +1812,7 @@ Three flatmates (A, B, C) split two separate monthly expenses: rent, and interne
 - A = 34% + 5% = **39%**
 - B = 25.5% + 5% = **30.5%**
 - C = 25.5% + 5% = **30.5%**
+
 (Total = 100%)
 
 **Who actually paid this month?** A paid the full rent (85%), B paid the full internet and cleaning bill (15%), and C paid nothing directly.
@@ -7576,6 +7580,7 @@ Splitting parents' expenses between siblings doesn't have to be a source of fami
 **نصيب كل شريك من إجمالي الشهر**:
 - سامي = 42% + 19.5% = **61.5%**
 - فهد = 28% + 10.5% = **38.5%**
+
 (المجموع = 100%)
 
 لو قُسّمت مصاريف الشهر بالتساوي بدل هذا الحساب، كل شريك يدفع 50% — أي أن فهد كان سيدفع 50% بدلاً من نصيبه الفعلي 38.5%، زيادة تقارب 30% عن نصيبه الحقيقي.
@@ -7697,6 +7702,7 @@ Combining the two ratios above (60%/40% ownership, 65%/35% usage) into a single 
 **Each partner's share of the month's total**:
 - Sami = 42% + 19.5% = **61.5%**
 - Fahad = 28% + 10.5% = **38.5%**
+
 (Total = 100%)
 
 If the month's expenses were split equally instead, each partner would pay 50% — meaning Fahad would pay 50% instead of his actual 38.5% share, about 30% more than his real amount.
